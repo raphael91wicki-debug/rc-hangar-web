@@ -31,3 +31,14 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .bar{justify-content:space-between}
 footer a{color:var(--muted);margin-left:16px}
 @media(max-width:600px){.hero h1{font-size:34px}nav{margin-left:0;width:100%}}
+.sec{margin-top:56px}
+.sec h2{font-size:26px;margin:0 0 18px;padding-left:12px;border-left:4px solid var(--accent)}
+.promo{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#000}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shot{flex:0 0 220px;scroll-snap-align:start}
+.shot img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);transition:transform .15s}
+.shot:hover img{transform:translateY(-4px);border-color:var(--accent)}
+dialog#lb{border:0;padding:0;background:transparent;max-width:95vw;max-height:95vh}
+dialog#lb::backdrop{background:rgba(0,0,0,.85)}
+dialog#lb img{max-height:92vh;max-width:95vw;display:block;border-radius:12px}
+dialog#lb button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;background:var(--accent);color:#111;font-size:26px;line-height:1;cursor:pointer}
