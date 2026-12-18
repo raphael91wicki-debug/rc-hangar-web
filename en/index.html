@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RC-Hangar – The app for your RC models</title>
+<meta name="description" content="RC-Hangar manages your RC airplanes and helicopters: components, transmitter backups, flight log, maintenance and more.">
+<link rel="alternate" hreflang="de" href="https://rc-hangar.ch/">
+<link rel="alternate" hreflang="fr" href="https://rc-hangar.ch/fr/">
+<link rel="alternate" hreflang="it" href="https://rc-hangar.ch/it/">
+<link rel="alternate" hreflang="en" href="https://rc-hangar.ch/en/">
+<link rel="alternate" hreflang="x-default" href="https://rc-hangar.ch/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="/en/"><img src="/logo.svg" alt="">RC-Hangar</a><nav><a href="/en/" aria-current="page">Home</a><a href="/handbuch.html">Manual</a><a href="/en/datenschutz.html">Privacy</a><a href="/en/konto-loeschen.html">Delete account</a><a href="/en/impressum.html">Legal notice</a></nav><div class="lang" aria-label="Language"><a href="/" hreflang="de" lang="de">DE</a><a href="/fr/" hreflang="fr" lang="fr">FR</a><a href="/it/" hreflang="it" lang="it">IT</a><a href="/en/" hreflang="en" lang="en" aria-current="true">EN</a></div></div></header>
+<main class="">
+
+<section class="hero">
+<img src="/logo.svg" alt="RC-Hangar Logo">
+<h1>RC-<span>Hangar</span></h1>
+<p>Your digital hangar for RC airplanes and helicopters. Models, components, transmitter backups, flight log and maintenance in one place.</p>
+<span class="badge">Coming soon to Google Play</span>
+<p style="margin-top:16px;font-size:16px"><a href="/handbuch.html">User manual</a> · <a href="/media/RC-Hangar-Benutzerhandbuch.pdf">Download PDF</a></p>
+</section>
+<div class="grid">
+<div class="card"><h3>Models &amp; components</h3><p>Record motor, servos, ESC, batteries and receiver with purchase date and price. Photos and invoices right with the model.</p></div>
+<div class="card"><h3>Transmitter and FBL backups</h3><p>Keep backup files from EdgeTX, Spektrum, Jeti, Futaba, Mikado and more safely with each model.</p></div>
+<div class="card"><h3>Flight log &amp; statistics</h3><p>Log flights with location and flight time, see your total flight time and export it as PDF or CSV.</p></div>
+<div class="card"><h3>Maintenance &amp; batteries</h3><p>Keep track of maintenance plans, checklists and battery cycles. QR labels for every model.</p></div>
+<div class="card"><h3>Invoices by scan</h3><p>Take a photo of an invoice and the app recognizes items and prices automatically.</p></div>
+<div class="card"><h3>Sell &amp; share</h3><p>Create a sales listing at the push of a button and share models with other pilots.</p></div>
+</div>
+<section class="sec">
+<h2>RC-Hangar on video</h2>
+<video class="promo" controls muted playsinline preload="none" poster="/media/video-poster.jpg" width="1920" height="1080">
+<source src="/media/rc-hangar-promo.mp4" type="video/mp4">
+</video>
+</section>
+<section class="sec">
+<h2>Inside the app</h2>
+<p class="small" style="color:var(--muted)">Screenshots and video show the German version of the app.</p>
+<div class="shots">
+<a class="shot" href="/media/screenshot-1-gross.jpg"><img src="/media/screenshot-1.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: Hangar"></a>
+<a class="shot" href="/media/screenshot-2-gross.jpg"><img src="/media/screenshot-2.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: Model"></a>
+<a class="shot" href="/media/screenshot-3-gross.jpg"><img src="/media/screenshot-3.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: Components"></a>
+<a class="shot" href="/media/screenshot-4-gross.jpg"><img src="/media/screenshot-4.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: Flight log"></a>
+<a class="shot" href="/media/screenshot-5-gross.jpg"><img src="/media/screenshot-5.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: AI invoice"></a>
+<a class="shot" href="/media/screenshot-6-gross.jpg"><img src="/media/screenshot-6.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: Pilot profile"></a>
+<a class="shot" href="/media/screenshot-7-gross.jpg"><img src="/media/screenshot-7.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: QR label"></a>
+<a class="shot" href="/media/screenshot-8-gross.jpg"><img src="/media/screenshot-8.jpg" width="540" height="960" loading="lazy" alt="RC-Hangar screenshot: Listing"></a>
+</div>
+</section>
+<dialog id="lb"><img alt=""><button type="button" aria-label="×">×</button></dialog>
+<script>
+(()=>{const d=document.getElementById('lb'),im=d.querySelector('img');
+document.querySelectorAll('.shot').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();im.src=a.href;im.alt=a.querySelector('img').alt;d.showModal();}));
+d.addEventListener('click',()=>d.close());})();
+</script>
+
+</main>
+<footer><div class="bar"><span>© 2026 Modellflug Kompetenzcenter Schweiz GmbH</span><span><a href="/en/datenschutz.html">Privacy</a><a href="/en/konto-loeschen.html">Delete account</a><a href="/en/impressum.html">Legal notice</a></span></div></footer>
+</body>
+</html>
