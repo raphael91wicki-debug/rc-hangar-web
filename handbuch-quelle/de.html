@@ -1,0 +1,539 @@
+<section class="chapter" id="willkommen">
+<h2><span class="num">1</span>Willkommen bei RC-Hangar</h2>
+<p class="lead">RC-Hangar ist dein digitaler Hangar für RC-Flugzeuge, Helikopter, Segler und Multicopter. Die App hält alles fest, was zu deinen Modellen gehört: Fotos, verbaute Komponenten mit Kaufdatum und Preis, Sender-Backups und Flybarless-Konfigurationen, Flüge, Wartung, Akkus, Rechnungen und vieles mehr.</p>
+<p>Dieses Handbuch beschreibt alle Funktionen der App in der Version 1.7. Die Kapitel sind so aufgebaut, wie du die App im Alltag benutzt: zuerst den Hangar einrichten, dann Modelle erfassen, fliegen, warten und am Ende vielleicht verkaufen.</p>
+<div class="grid2">
+<div class="info"><h4>Deine Daten bleiben bei dir</h4><p>Alle Modelle, Fotos und Dateien werden lokal auf deinem Handy gespeichert. Für die meisten Funktionen brauchst du weder Internet noch ein Konto. Online gehen nur die KI-Rechnungserkennung, der gemeinsame Hersteller-Katalog und die freiwillige Cloud-Sicherung.</p></div>
+<div class="info"><h4>Drei Stufen</h4><p><b>Free</b> ist gratis und reicht für bis zu 5 Modelle. <b>Pro</b> und <b>Master</b> sind Abos mit vielen Zusatzfunktionen und lassen sich 7 Tage gratis testen. Die Übersicht findest du in <a href="#stufen">Kapitel 26</a>.</p></div>
+</div>
+<h3>So liest du dieses Handbuch</h3>
+<p>Neben jeder Überschrift steht, ab welcher Stufe eine Funktion enthalten ist: <span class="tier free">Free</span> <span class="tier pro">Pro</span> <span class="tier master">Master</span>. Ist eine Funktion in deiner Stufe nicht enthalten, zeigt die App an ihrer Stelle ein Schloss 🔒 und einen Hinweis, mit welcher Stufe du sie freischaltest.</p>
+<div class="tip"><b>Tipp:</b> Schaltflächen und Beschriftungen der App sind im Text <span class="ui">so hervorgehoben</span>.</div>
+</section>
+
+<section class="chapter" id="start">
+<h2><span class="num">2</span>Erste Schritte</h2>
+<h3>Installation</h3>
+<p>RC-Hangar gibt es für Android im Google Play Store. Suche nach „RC-Hangar“ und tippe auf <span class="ui">Installieren</span>.</p>
+<h3>Der erste Start</h3>
+<p>Beim Öffnen rollt das Hangartor auf und gibt den Blick auf deinen Hangar frei. Beim ersten Start ist der Hangar noch leer. Ein Konto brauchst du nicht, du kannst sofort loslegen.</p>
+<h3>Dein erstes Modell in drei Minuten</h3>
+<ol class="steps">
+<li>Tippe unten auf <span class="ui">＋ Modell hinzufügen</span>.</li>
+<li>Gib einen <b>Namen</b> ein (z.B. „Extra 330 SC“), wähle den <b>Typ</b> (Flugzeug, Helikopter, Segler, Multicopter, Andere) und den <b>Hersteller</b>.</li>
+<li>Ergänze nach Wunsch Spannweite bzw. Rotordurchmesser, Gewicht, Status, Kaufdatum und Kaufpreis und tippe auf <span class="ui">Speichern</span>.</li>
+<li>Tippe im Modell oben auf <span class="ui">＋ Foto hinzufügen</span> und mache mit der Kamera ein Bild oder wähle eines aus der Galerie.</li>
+<li>Erfasse unter <span class="ui">Komponenten → ＋ Neu</span> Motor, Regler, Servos, Empfänger und Akkus.</li>
+</ol>
+<p>Fertig: Dein Modell steht im Hangar, mit Titelbild und Gesamtwert.</p>
+<div class="tip"><b>Tipp:</b> Leg dir gleich am Anfang dein <a href="#pilot">Pilotenprofil</a> an (Pro). Name, Telefon und Registrierungsnummer erscheinen dann automatisch auf den <a href="#qr">QR-Etiketten</a>.</div>
+</section>
+
+<section class="chapter" id="hangar">
+<h2><span class="num">3</span>Der Hangar <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>Der Hangar ist die Startseite der App. Hier siehst du alle Modelle auf einen Blick.</p>
+<h3>Kopfbereich</h3>
+<ul>
+<li><b>Stufen-Abzeichen</b> (FREE, PRO oder MASTER) neben „Mein“: Antippen öffnet die Stufenübersicht.</li>
+<li><b>Pilotenfoto</b> bzw. 👤: öffnet dein Pilotenprofil.</li>
+<li><span class="ui">⇩ Import</span>: ein geteiltes Modell (.rchangar-Datei) importieren, siehe <a href="#teilen">Kapitel 21</a>.</li>
+<li><span class="ui">⚙</span>: öffnet die Einstellungen.</li>
+</ul>
+<h3>Kennzahlen</h3>
+<p><b>Modelle</b> zählt alle Modelle ausser den verkauften. <b>Wert</b> ist die Summe aus Kaufpreis und Komponenten aller nicht verkauften Modelle. <b>Flugzeit</b> zeigt die gesamte Flugzeit aus dem Logbuch; Antippen öffnet das Logbuch über alle Modelle.</p>
+<h3>Werkzeugleiste</h3>
+<p><span class="ui">🔍 Suche</span>, <span class="ui">⏱ Flug</span> (Stoppuhr, Pro), <span class="ui">🔋 Akkus</span>, <span class="ui">📦 Lager</span> und <span class="ui">☑ To-do</span> führen direkt zu den jeweiligen Bereichen. Beim To-do zeigt eine Zahl, wie viele Punkte über alle Modelle noch offen sind.</p>
+</div>
+<figure class="phone"><img src="img/s1.jpg" alt="Hangar"><figcaption>Der Hangar mit Kennzahlen, Werkzeugleiste und Filter</figcaption></figure>
+</div>
+<h3>Filter und Modellkarten</h3>
+<p>Hast du Modelle verschiedener Typen, erscheinen Filter (<span class="ui">Alle</span>, <span class="ui">✈ Flugzeug</span>, <span class="ui">🚁 Helikopter</span> …). Jede Modellkarte zeigt Titelbild, Name, Typ, Hersteller, Anzahl Komponenten, offene To-dos (☑ … offen) und den Wert. Gebraucht gekaufte Modelle tragen den Zusatz „Occasion“. Verkaufte Modelle werden blass dargestellt.</p>
+<h3>Status direkt ändern</h3>
+<p>Oben rechts auf jeder Karte steht der Status. Tippe darauf, um ihn ohne Umweg zu ändern:</p>
+<table class="t"><tr><th>Status</th><th>Bedeutung</th></tr>
+<tr><td><span class="st ready">Flugbereit</span></td><td>Das Modell ist einsatzbereit.</td></tr>
+<tr><td><span class="st build">Im Bau</span></td><td>Bausatz oder Umbau in Arbeit.</td></tr>
+<tr><td><span class="st repair">Reparatur</span></td><td>Defekt oder in Reparatur.</td></tr>
+<tr><td><span class="st sold">Verkauft</span></td><td>Bleibt zur Dokumentation erhalten, zählt aber nicht mehr zum Hangarwert.</td></tr></table>
+<p>Ist bei einem Modell eine Wartung fällig, erscheint oben ein roter Hinweis und die Karte trägt die Markierung <b>🔧 Wartung fällig</b> oder <b>🔧 bald Wartung</b> (Pro).</p>
+<div class="note"><b>Free:</b> In der Gratis-Version haben 5 Modelle Platz. Beim sechsten Modell weist dich die App auf Pro hin.</div>
+</section>
+
+<section class="chapter" id="modelle">
+<h2><span class="num">4</span>Modelle erfassen und verwalten <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<h3>Modelldaten</h3>
+<table class="t">
+<tr><td><b>Name *</b></td><td>Pflichtfeld, z.B. „Goblin 700“.</td></tr>
+<tr><td><b>Typ</b></td><td>Flugzeug, Helikopter, Segler, Multicopter oder Andere.</td></tr>
+<tr><td><b>Hersteller</b></td><td>Auswahl aus dem Katalog oder eigener Eintrag.</td></tr>
+<tr><td><b>Spannweite / Rotor-Ø</b></td><td>In Millimetern. Bei Helis und Multicoptern heisst das Feld Rotordurchmesser.</td></tr>
+<tr><td><b>Gewicht</b></td><td>In Gramm. Ab 25 000 g erscheint der Reiter <a href="#zulassung">Zulassung</a>.</td></tr>
+<tr><td><b>Status</b></td><td>Flugbereit, Im Bau, Reparatur, Verkauft.</td></tr>
+<tr><td><b>Kauf</b></td><td>Kaufdatum und Preis des Bausatzes bzw. ARF. Bei Occasionen der Totalpreis (siehe unten).</td></tr>
+<tr><td><b>Notizen</b></td><td>Freitext, z.B. Schwerpunkt, Ruderausschläge, Einstellwerte.</td></tr>
+</table>
+<p>Ändern kannst du alles jederzeit über <span class="ui">✎ Bearbeiten</span>.</p>
+<h3>Occasion-Modelle</h3>
+<p>Hast du ein Modell gebraucht gekauft, schalte beim Erfassen <span class="ui">Occasion erworben</span> ein. Dann gibst du nur Kaufdatum und <b>Totalpreis</b> für das ganze Modell inklusive Ausrüstung an. Komponenten kannst du später erfassen; ihre Preise sind freiwillig und werden nicht dazugezählt. In der Übersicht steht dann <b>Kaufpreis (Occasion)</b> statt Gesamtwert.</p>
+<h3>Fotos</h3>
+<p>Oben im Modell liegt die Fotogalerie. <span class="ui">＋ Foto hinzufügen</span> öffnet Kamera oder Galerie (auch mehrere Bilder auf einmal). Wische seitlich durch die Bilder, tippe für die Grossansicht. <b>Lange drücken</b> auf ein Foto bietet <span class="ui">Als Titelbild</span> und <span class="ui">Löschen</span>.</p>
+</div>
+<figure class="phone"><img src="img/s2.jpg" alt="Modell im Detail"><figcaption>Modellansicht mit Galerie, Status, Reitern und Gesamtwert</figcaption></figure>
+</div>
+<h3>Die Reiter eines Modells</h3>
+<table class="t"><tr><th>Reiter</th><th>Inhalt</th><th>Stufe</th></tr>
+<tr><td>Übersicht</td><td>Gesamtwert, Schnellzugriffe, Daten, Komponenten, Konfigurationen, Rechnungen</td><td><span class="tier free">Free</span></td></tr>
+<tr><td>To-do</td><td>Was am Modell noch zu erledigen ist (<a href="#todo">Kapitel 11</a>)</td><td><span class="tier free">Free</span></td></tr>
+<tr><td>Logbuch</td><td>Flüge dieses Modells (<a href="#logbuch">Kapitel 8</a>)</td><td><span class="tier free">Free</span></td></tr>
+<tr><td>Wartung</td><td>Wartungsplan und Ersatzteile (<a href="#wartung">Kapitel 12</a>)</td><td><span class="tier pro">Pro</span></td></tr>
+<tr><td>Baubericht</td><td>Baudokumentation mit Fotos und Videos (<a href="#bau">Kapitel 15</a>)</td><td><span class="tier pro">Pro</span></td></tr>
+<tr><td>Zulassung</td><td>Nur bei Modellen ab 25 kg (<a href="#zulassung">Kapitel 16</a>)</td><td><span class="tier pro">Pro</span></td></tr>
+<tr><td>Wettbewerbe</td><td>Ergebnisse und Ranglisten (<a href="#wettbewerbe">Kapitel 17</a>)</td><td><span class="tier master">Master</span></td></tr>
+</table>
+<h3>Übersicht und Gesamtwert</h3>
+<p>Der <b>Gesamtwert (neu)</b> ist der Kaufpreis des Modells plus alle Komponenten (Stückpreis × Anzahl). Bei Occasionen zählt nur der Totalpreis. Darunter findest du die Schnellzugriffe <span class="ui">🏷 Inserat</span>, <span class="ui">✎ Bearbeiten</span>, <span class="ui">☑ Checkliste</span>, <span class="ui">▦ QR-Etikett</span> und <span class="ui">⇪ Modell exportieren / teilen</span>.</p>
+<h3>Modell löschen</h3>
+<p>Ganz unten in der Übersicht: <span class="ui">Modell löschen</span>. Dabei werden alle Fotos, Komponenten und Dateien des Modells endgültig entfernt. Möchtest du die Geschichte behalten, setze den Status besser auf <b>Verkauft</b>.</p>
+</section>
+
+<section class="chapter" id="komponenten">
+<h2><span class="num">5</span>Komponenten <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>Komponenten sind alle Teile, die in einem Modell verbaut sind. Tippe in der Übersicht bei <b>Komponenten</b> auf <span class="ui">＋ Neu</span>.</p>
+<ol class="steps">
+<li><b>Kategorie</b> wählen: Motor, Regler (ESC), Servo, Akku, Empfänger, Flybarless / Gyro, Flugsteuerung / FC, Propeller, Rotorblätter, Heckrotorblätter, BEC, Telemetrie / Sensor, Kamera / FPV, Fahrwerk, Spinner oder Sonstiges.</li>
+<li><b>Hersteller</b> und danach <b>Bezeichnung / Typ</b> aus der Liste wählen. Die Typen passen sich dem gewählten Hersteller an.</li>
+<li><b>Anzahl</b> und <b>Stückpreis</b> eingeben, z.B. 4 Servos à CHF 89.–.</li>
+<li><b>Kaufdatum</b>, <b>Händler</b> und <b>Notizen</b> (Seriennummer, Garantie …) ergänzen.</li>
+</ol>
+<p>Die Liste im Modell zeigt Kategorie, Hersteller, Typ, Kaufdatum, Händler und Preis, darunter die <b>Summe Komponenten</b>. Tippe auf eine Komponente, um sie zu bearbeiten oder zu löschen.</p>
+</div>
+<figure class="phone"><img src="img/s3.jpg" alt="Komponenten"><figcaption>Daten und Komponenten mit Preis, Kaufdatum und Händler</figcaption></figure>
+</div>
+<h3>Der gemeinsame Hersteller-Katalog</h3>
+<p>Die Auswahlfelder für Hersteller, Typ und Händler enthalten bereits viele gängige Marken. Fehlt etwas, tippe ins Suchfeld der Liste und wähle <span class="ui">＋ „…“ als Hersteller hinzufügen</span>. Der Eintrag steht dir sofort zur Verfügung. Mit Internetverbindung wird er zusätzlich geprüft und, wenn er korrekt ist, für alle Nutzer in den gemeinsamen Katalog übernommen.</p>
+</section>
+
+<section class="chapter" id="konfig">
+<h2><span class="num">6</span>Sender-Backups und Konfigurationen <span class="tier free">Free</span></h2>
+<p>Unter <b>Konfigurationen</b> legst du Dateien ab, mit denen du ein Modell nach einem Defekt oder Senderwechsel schnell wieder einrichtest: Sender-Modellspeicher, Flybarless-Setups und Flugsteuerungs-Konfigurationen.</p>
+<ol class="steps">
+<li>In der Übersicht bei <b>Konfigurationen</b> auf <span class="ui">＋ Neu</span> tippen.</li>
+<li><b>Art</b> wählen: Sender, Flybarless, Flugsteuerung (FC) oder Andere.</li>
+<li><b>Hersteller / System</b> und das Gerät angeben (z.B. Jeti DS-24, VBar NEO).</li>
+<li><span class="ui">📂 Datei auswählen</span> und die Datei aus dem Handy, Google Drive oder einem USB-Stick wählen.</li>
+<li>Datum der Sicherung und eine Notiz ergänzen (z.B. „nach Umbau auf 6S“), dann <span class="ui">Konfiguration speichern</span>.</li>
+</ol>
+<p>Mit <span class="ui">Teilen / Speichern</span> gibst du die Datei später wieder heraus, z.B. per Mail an den PC oder in einen Ordner.</p>
+<h3>Welche Datei brauche ich?</h3>
+<p>Je nach Hersteller zeigt die App einen passenden Hinweis 💡. Eine Auswahl:</p>
+<table class="t small"><tr><th>System</th><th>Datei</th></tr>
+<tr><td>EdgeTX</td><td>Modelldatei aus /MODELS (.yml) oder Backup aus EdgeTX Companion (.etx)</td></tr>
+<tr><td>OpenTX</td><td>Backup aus OpenTX Companion (.otx) oder .eepe/.bin</td></tr>
+<tr><td>Spektrum</td><td>Modelldatei von der SD-Karte (.SPM)</td></tr>
+<tr><td>Jeti</td><td>Modelldatei aus /Model (.jsn)</td></tr>
+<tr><td>Futaba</td><td>Modelldatei von der SD-Karte (z.B. Ordner MODEL)</td></tr>
+<tr><td>Graupner</td><td>Modelldatei von der SD-Karte (.mdl)</td></tr>
+<tr><td>FrSky (ETHOS)</td><td>Modelldatei aus /models (.bin)</td></tr>
+<tr><td>Mikado VBar / VBar Control</td><td>Backup über VControl-Software, vbar-control.com oder die VBar-Software am PC</td></tr>
+<tr><td>Rotorflight, Betaflight, INAV</td><td>Im Configurator unter CLI „diff all“ als Textdatei speichern</td></tr>
+<tr><td>BavarianDemon, Spirit, MSH Brain / iKon</td><td>Setup in der jeweiligen PC-Software bzw. App als Datei speichern</td></tr>
+<tr><td>ArduPilot, PX4</td><td>Parameter aus Mission Planner bzw. QGroundControl als Datei speichern</td></tr>
+</table>
+</section>
+
+<section class="chapter" id="rechnungen">
+<h2><span class="num">7</span>Rechnungen und KI-Rechnungserkennung <span class="tier pro">Pro</span> <span class="tier master">Master</span></h2>
+<h3>Rechnungen ablegen <span class="tier pro">Pro</span></h3>
+<p>Garantiefall, Versicherung oder Verkauf: Mit RC-Hangar hast du die Belege immer beim Modell. In der Übersicht bei <b>Rechnungen &amp; Dokumente</b> auf <span class="ui">＋ Neu</span> tippen.</p>
+<ul>
+<li><span class="ui">📷 Kamera</span>: Rechnung fotografieren. Mehrseitig? Einfach weitere Seiten aufnehmen. Lange drücken entfernt eine Seite.</li>
+<li><span class="ui">🖼 Bilder</span>: Fotos aus der Galerie wählen.</li>
+<li><span class="ui">📄 PDF</span>: eine PDF-Rechnung (z.B. aus dem Mail-Anhang) wählen.</li>
+</ul>
+<p>Titel und Datum ergänzen, dann <span class="ui">Nur speichern</span>. Fotos werden automatisch zu einem PDF zusammengefasst. Im Modell kannst du jedes Dokument <span class="ui">Öffnen</span>, teilen (⇪) oder löschen (✕).</p>
+<div class="withfig">
+<div>
+<h3>Rechnung mit KI auslesen <span class="tier master">Master</span></h3>
+<p>Mit Master liest die App die Rechnung für dich: Händler, Datum, Währung und alle Positionen mit Hersteller, Typ, Anzahl und Preis.</p>
+<ol class="steps">
+<li>Beim Erfassen <span class="ui">✨ Speichern und mit KI auslesen</span> wählen, oder bei einer bereits gespeicherten Rechnung auf <span class="ui">✨ Auslesen</span> tippen.</li>
+<li>Nach 10 bis 30 Sekunden erscheinen die erkannten Positionen. Komponenten sind vorausgewählt, Versandkosten und Ähnliches nicht.</li>
+<li>Haken setzen oder entfernen. Wird das Modell selbst erkannt, kannst du unter <b>Modelldaten ergänzen</b> leere Felder (z.B. Kaufpreis, Hersteller) übernehmen lassen.</li>
+<li><span class="ui">Ausgewählte übernehmen</span>: Die Positionen werden als Komponenten mit Kaufdatum, Händler und Preis gespeichert.</li>
+</ol>
+<div class="note"><b>Bitte kurz prüfen:</b> Bei schlecht lesbaren Belegen kann sich die KI irren. Alles lässt sich danach bearbeiten. Ist die Rechnung in einer anderen Währung als in der App eingestellt, weist dich die App darauf hin; die Preise werden nicht umgerechnet.</div>
+<p class="small">Zum Auslesen wird die Rechnung über eine gesicherte Verbindung an unseren Server und von dort an einen KI-Dienst übermittelt. Sie wird nur für das Auslesen verwendet. Dafür braucht es eine Internetverbindung.</p>
+</div>
+<figure class="phone"><img src="img/s5.jpg" alt="Rechnung auslesen"><figcaption>Erkannte Positionen einer Rechnung zum Übernehmen</figcaption></figure>
+</div>
+</section>
+
+<section class="chapter" id="logbuch">
+<h2><span class="num">8</span>Flug-Logbuch und Statistik <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>Im Reiter <b>Logbuch</b> eines Modells hältst du jeden Flug fest. Oben siehst du <b>Flugzeit total</b>, Anzahl <b>Flüge</b>, die <b>Ø Flugzeit</b>, Anzahl Wettbewerbs- und Showflüge und bei Jets den Stand der Turbine.</p>
+<h3>Flug eintragen</h3>
+<ol class="steps">
+<li><span class="ui">＋ Flug eintragen</span> tippen.</li>
+<li><b>Datum</b> und <b>Flugort</b> (z.B. „MG Winterthur, Hegmatten“) angeben.</li>
+<li><b>Flugzeit</b> in Minuten und Sekunden eingeben.</li>
+<li>Bei Turbinen optional <b>Run-Time Turbine Total</b> (Stand des Laufzeitzählers nach dem Flug in Stunden und Minuten).</li>
+<li><b>Geflogene Akkus</b> antippen, damit die Zyklen mitgezählt werden (<a href="#akkus">Kapitel 13</a>).</li>
+<li>Bei Bedarf <span class="ui">🏆 Wettbewerb</span> oder <span class="ui">🎪 Flugshow</span> auf JA stellen und eine Notiz erfassen.</li>
+</ol>
+<p>Einen Flug bearbeitest oder löschst du durch Antippen in der Liste.</p>
+</div>
+<figure class="phone"><img src="img/s4.jpg" alt="Flug-Logbuch"><figcaption>Logbuch eines Modells mit Flugzeit und Statistik</figcaption></figure>
+</div>
+<h3>Logbuch über alle Modelle</h3>
+<p>Tippe im Hangar auf die Kennzahl <b>Flugzeit ›</b>. Hier siehst du alle Flüge aller Modelle mit denselben Kennzahlen.</p>
+<h3>Statistik exportieren <span class="tier pro">Pro</span></h3>
+<p><span class="ui">⇪ Statistik</span> erstellt wahlweise für dieses Modell oder alle Modelle einen <b>PDF-Bericht</b> oder eine <b>Excel-Tabelle (CSV)</b>. Die Datei teilst du direkt per Mail, WhatsApp oder speicherst sie in Google Drive, z.B. als Flugnachweis für den Verein oder die Versicherung.</p>
+</section>
+
+<section class="chapter" id="stoppuhr">
+<h2><span class="num">9</span>Stoppuhr mit GPS <span class="tier pro">Pro</span></h2>
+<p>Am Flugplatz geht es am schnellsten mit der Stoppuhr. Du startest sie im Hangar mit <span class="ui">⏱ Flug</span>, im Logbuch eines Modells mit <span class="ui">⏱ Stoppuhr starten</span> oder direkt nach der abgehakten Checkliste.</p>
+<ol class="steps">
+<li><b>Modell</b> wählen (bei nur einem Modell ist es schon gewählt).</li>
+<li>Der <b>Flugort</b> wird per GPS ermittelt. Warst du schon einmal am selben Platz (im Umkreis von etwa 1,5 km), übernimmt die App den Namen aus deinen früheren Flügen. Du kannst ihn jederzeit überschreiben.</li>
+<li><span class="ui">▶ START</span> beim Abheben, <span class="ui">■ LANDUNG</span> nach der Landung. Der Bildschirm bleibt dabei eingeschaltet.</li>
+<li>Geflogene <b>Akkus</b> antippen, optional 🏆 Wettbewerb oder 🎪 Flugshow markieren.</li>
+<li><span class="ui">✓ Flug speichern</span>. Der Flug landet mit Datum, Ort, Zeit und GPS-Position im Logbuch.</li>
+</ol>
+<p>Danach ist die Stoppuhr sofort für den nächsten Flug bereit. Die App zählt mit, wie viele Flüge du in dieser Sitzung gespeichert hast. Mit <span class="ui">Fertig, zum Logbuch</span> beendest du die Sitzung.</p>
+<div class="tip"><b>Ohne GPS:</b> Erlaubst du den Standort nicht, funktioniert die Stoppuhr trotzdem. Den Flugort gibst du dann von Hand ein.</div>
+</section>
+
+<section class="chapter" id="checkliste">
+<h2><span class="num">10</span>Checkliste vor dem Flug <span class="tier free">Free</span></h2>
+<p>Jedes Modell hat eine eigene Checkliste. Öffne sie in der Übersicht mit <span class="ui">☑ Checkliste</span>. Für neue Modelle ist bereits eine passende Liste vorbereitet, z.B. für Flugzeuge:</p>
+<ul class="cols"><li>Akkus geladen (Flug- &amp; Empfängerakku)</li><li>Schwerpunkt geprüft</li><li>Ruderausschläge &amp; -richtungen geprüft</li><li>Failsafe geprüft</li><li>Reichweitentest gemacht</li><li>Propeller fest &amp; unbeschädigt</li></ul>
+<p>Für Helis, Segler und Multicopter gibt es eigene Vorlagen (z.B. Taumelscheibe &amp; Pitch-Richtung, Flächen gesichert, GPS-Fix / Home-Punkt).</p>
+<ul>
+<li>Tippe einen Punkt an, um ihn abzuhaken. Sind alle Punkte erledigt, gibt das Handy ein kurzes Signal.</li>
+<li>Mit Pro erscheint dann <span class="ui">⏱ Flug starten (Stoppuhr)</span>.</li>
+<li><span class="ui">↺ Zurücksetzen</span> entfernt alle Haken für den nächsten Flug.</li>
+<li><span class="ui">✎ Bearbeiten</span>: ein Punkt pro Zeile, frei änderbar.</li>
+</ul>
+<h3>SMV Sicherheit im Modellflug</h3>
+<p>Unter der Checkliste findest du den Knopf <span class="ui">🛡 SMV Sicherheit im Modellflug</span>. Beim ersten Antippen hinterlegst du einmalig das PDF „Sicherheit im Modellflug“ (z.B. das Merkblatt des SMV). Danach öffnet es sich bei allen Modellen mit einem Tipp. Lange drücken ersetzt das PDF.</p>
+</section>
+
+<section class="chapter" id="todo">
+<h2><span class="num">11</span>To-do-Liste <span class="tier free">Free</span></h2>
+<p>Was muss am Modell noch gemacht werden? Im Reiter <b>To-do</b> jedes Modells hältst du offene Arbeiten fest, z.B. „Querruderservo tauschen“ oder „Schwerpunkt neu einstellen“. Die Zahl im Reiter zeigt, wie viele Punkte noch offen sind.</p>
+<ul>
+<li>Oben einen <b>neuen Punkt</b> eingeben und mit <span class="ui">＋</span> hinzufügen.</li>
+<li><b>Antippen</b> hakt einen Punkt ab; erledigte Punkte erscheinen mit Datum unter <b>Erledigt</b>.</li>
+<li><b>Lange drücken</b> zum Bearbeiten oder Löschen.</li>
+<li><span class="ui">🧹 Erledigte entfernen</span> räumt die Liste auf.</li>
+</ul>
+<h3>Übersicht über alle Modelle</h3>
+<p><span class="ui">☑ To-do</span> im Hangar zeigt alle offenen Punkte, nach Modell gruppiert. Antippen hakt einen Punkt direkt ab, der Modellname öffnet die ganze Liste des Modells.</p>
+</section>
+
+<section class="chapter" id="wartung">
+<h2><span class="num">12</span>Wartungsplan <span class="tier pro">Pro</span></h2>
+<p>Im Reiter <b>Wartung</b> planst du wiederkehrende Arbeiten. Die App zählt Flüge und Flugzeit aus dem Logbuch mit und meldet, wann etwas fällig ist.</p>
+<ol class="steps">
+<li><span class="ui">＋ Wartung hinzufügen</span> tippen.</li>
+<li>Eine <b>Vorlage</b> wählen, z.B. „Heckriemen prüfen / spannen“ (alle 20 Flüge) oder „Turbinen-Service“ (alle 25 Std.), oder selbst eingeben, <b>was zu tun ist</b>.</li>
+<li>Ein oder mehrere <b>Intervalle</b> angeben: alle … Flüge, alle … Stunden Flugzeit, alle … Tage. Fällig ist die Arbeit, sobald eines davon erreicht ist.</li>
+<li>Optional <b>Zuletzt erledigt</b> und eine Notiz (Fett, Drehmoment, Ersatzteilnummer) eintragen.</li>
+</ol>
+<h3>Anzeige und Erledigen</h3>
+<p>Jede Arbeit zeigt das Intervall, wann sie zuletzt erledigt wurde und den Stand, z.B. „noch 5 Flüge“ (grün), „bald“ (gelb, ab 80 % des Intervalls) oder „3 Flüge überfällig“ (rot). Fällige Arbeiten erscheinen auch im Hangar. Nach der Arbeit tippst du auf <span class="ui">✓ Erledigt</span>: Die App setzt das heutige Datum und den aktuellen Flugstand als neuen Ausgangspunkt.</p>
+<h3>Ersatzteile zum Modell</h3>
+<p>Unter dem Wartungsplan stehen die <b>Ersatzteile &amp; Wünsche</b> für dieses Modell aus dem <a href="#lager">Lager</a>.</p>
+</section>
+
+<section class="chapter" id="akkus">
+<h2><span class="num">13</span>Akkus <span class="tier free">Free</span></h2>
+<p>Im Hangar über <span class="ui">🔋 Akkus</span>. Die Übersicht zeigt die Anzahl aktiver Akkus, die Zyklen total und je Akku Zyklen, Innenwiderstand und den letzten Einsatz.</p>
+<ol class="steps">
+<li><span class="ui">＋ Akku erfassen</span> tippen.</li>
+<li><b>Nummer / Bezeichnung</b> vergeben (z.B. „A12“) und am besten auch als Aufkleber auf den Akku kleben.</li>
+<li>Hersteller, Zellen, Kapazität (mAh), C-Rate und Kaufdatum angeben.</li>
+<li>Unter <b>Zustand</b>: <b>Zyklen vorher</b> (falls der Akku schon gebraucht ist) und den <b>Innenwiderstand</b> laut Ladegerät.</li>
+</ol>
+<p>Jedes Mal, wenn du beim Flug einen Akku antippst, zählt die App einen Zyklus dazu. Beim nächsten Flug mit demselben Modell stehen die zuletzt verwendeten Akkus oben.</p>
+<div class="tip"><b>Ausgemustert statt gelöscht:</b> Ist ein Akku aufgebläht oder schwach, setze den Haken <span class="ui">Ausgemustert</span>. Er erscheint dann nicht mehr bei der Flugerfassung, die Statistik bleibt aber erhalten.</div>
+</section>
+
+<section class="chapter" id="lager">
+<h2><span class="num">14</span>Lager und Wunschliste <span class="tier pro">Pro</span></h2>
+<p>Im Hangar über <span class="ui">📦 Lager</span>. Hier verwaltest du alles, was nicht verbaut ist („was liegt im Keller“), und was du noch kaufen willst.</p>
+<ul>
+<li><b>📦 Lager</b>: Ersatzteile und Komponenten mit Anzahl, Stückpreis, Händler und Lagerort. Oben siehst du die Stückzahl und den <b>Lagerwert</b>.</li>
+<li><b>⭐ Wunschliste</b>: geplante Käufe mit Händler und Preis. Oben steht das <b>Budget</b>.</li>
+</ul>
+<p>Ein Teil kann allgemein sein oder zu einem Modell gehören. Praktische Abkürzungen:</p>
+<ul>
+<li><span class="ui">📦 Gekauft → ins Lager</span> verschiebt einen Wunsch ins Lager.</li>
+<li><span class="ui">🔧 In Modell einbauen</span> übernimmt ein Stück als Komponente in ein Modell (mit heutigem Datum) und zieht es im Lager ab.</li>
+</ul>
+</section>
+
+<section class="chapter" id="bau">
+<h2><span class="num">15</span>Baubericht <span class="tier pro">Pro</span></h2>
+<p>Im Reiter <b>Baubericht</b> dokumentierst du den Bau oder grössere Umbauten Schritt für Schritt. Oben siehst du die <b>Bauzeit gesamt</b> und die Anzahl Einträge.</p>
+<ol class="steps">
+<li><span class="ui">＋ Neuer Eintrag</span> tippen.</li>
+<li>Datum, <b>Titel</b> (z.B. „Tragflächen beplankt“) und Beschreibung (Material, Kleber, Probleme, Tipps) erfassen.</li>
+<li><b>Zeitbedarf</b> in Stunden und Minuten eintragen.</li>
+<li>Mit <span class="ui">📷 Foto</span>, <span class="ui">🎥 Video</span> (bis 5 Minuten) oder <span class="ui">🖼 Galerie</span> Bilder und Videos anhängen. Lange drücken entfernt ein Medium.</li>
+</ol>
+<p>Ein Baubericht macht sich auch beim Verkauf gut oder als Nachweis bei der Bauprüfung von Grossmodellen.</p>
+</section>
+
+<section class="chapter" id="zulassung">
+<h2><span class="num">16</span>Zulassung für Grossmodelle ab 25 kg <span class="tier pro">Pro</span></h2>
+<p>Wiegt ein Modell 25 kg oder mehr (Feld <b>Gewicht</b> ≥ 25 000 g), erscheint der Reiter <b>Zulassung</b>. Dort legst du alle Unterlagen ab, die für den Betrieb eines Grossmodells nötig sind.</p>
+<ol class="steps">
+<li><span class="ui">＋ Dokument hinzufügen</span> tippen.</li>
+<li>Art wählen: Betriebsbewilligung, Prüfprotokoll, Bauprüfung, Versicherungsnachweis, Kenntnisnachweis Pilot, Foto Prüfung / Modell oder Sonstiges.</li>
+<li>Titel, Datum und optional <b>Gültig bis</b> eintragen und die Datei (PDF oder Foto) anhängen.</li>
+</ol>
+<p>Mit Ablaufdatum warnt die App rechtzeitig: <b>„Läuft ab in … Tagen“</b> ab 60 Tagen vor Ablauf und <b>„Abgelaufen seit …“</b> danach. Oben im Reiter siehst du, wie viele Dokumente abgelaufen oder bald fällig sind.</p>
+<div class="note">Die App hilft beim Ordnen der Unterlagen. Welche Bewilligungen für dein Modell nötig sind, legen die Behörden (in der Schweiz das BAZL) und dein Verband fest.</div>
+</section>
+
+<section class="chapter" id="wettbewerbe">
+<h2><span class="num">17</span>Wettbewerbe <span class="tier master">Master</span></h2>
+<p>Im Reiter <b>Wettbewerbe</b> sammelst du deine Resultate mit diesem Modell. Oben stehen die Anzahl <b>Events</b>, dein <b>bester Platz</b> und die Anzahl <b>Podestplätze</b>.</p>
+<ol class="steps">
+<li><span class="ui">＋ Wettbewerb erfassen</span> tippen.</li>
+<li><b>Event</b> (z.B. „Schweizermeisterschaft F3A“), Datum, <b>Austragungsort</b> und <b>Klasse</b> angeben. Für die Klasse gibt es Vorschläge wie F3A Kunstflug, F3C Heli, F3N Freestyle, F5J Elektrosegler, F4 Scale, Jet oder Fun-Fly.</li>
+<li><b>Ergebnis</b>: Platz, Anzahl Teilnehmer und Punkte.</li>
+<li>Notizen (Wetter, Durchgänge, Punktrichter, Erkenntnisse) und die <b>Rangliste</b> als PDF oder Foto anhängen.</li>
+</ol>
+<p>Podestplätze erhalten eine Medaille 🥇🥈🥉. Ranglisten öffnest du direkt aus der Liste.</p>
+</section>
+
+<section class="chapter" id="pilot">
+<h2><span class="num">18</span>Pilotenprofil <span class="tier pro">Pro</span></h2>
+<div class="withfig">
+<div>
+<p>Tippe im Hangar oben auf 👤 bzw. dein Foto. Das Profil speichert automatisch.</p>
+<ul>
+<li><b>Foto</b>: mit Kamera oder aus der Galerie, erscheint im Hangar.</li>
+<li><b>Kontakt</b>: Vorname, Name, Strasse, PLZ / Ort, Telefon, E-Mail.</li>
+<li><b>Versicherungen</b> 🛡: Versicherung, Policennummer, Gültig bis, Notiz (z.B. Deckungssumme) und die Versicherungskarte als Foto oder PDF.</li>
+<li><b>Registrierungen</b> 🪪: Register / Behörde (z.B. BAZL, EASA), Registrierungsnummer, Gültig bis und Nachweis. Mit <span class="ui">Diese Nummer auf die QR-Etiketten drucken</span> legst du fest, welche Nummer auf die Etiketten kommt.</li>
+<li><b>Vereine</b> 🏁: Verein / Verband (z.B. SMV), Mitgliedernummer, Notiz und Mitgliederausweis.</li>
+<li><b>Zertifikate &amp; Nachweise</b>: weitere Dokumente wie Kenntnisnachweis oder Drohnenausweis.</li>
+</ul>
+<p>Du kannst beliebig viele Versicherungen, Registrierungen und Vereine erfassen. Auch hier warnt die App vor ablaufenden Einträgen.</p>
+<h3>Karten fotografieren</h3>
+<p>Beim Fotografieren einer Karte erscheint ein Rahmen im Kartenformat. Richte ihn auf die Karte aus, die App schneidet das Bild direkt zu. <span class="tier master">Master</span> Zusätzlich liest die KI Organisation, Nummer und Gültigkeit von der Karte und füllt leere Felder aus. Bitte die Angaben kurz prüfen.</p>
+</div>
+<figure class="phone"><img src="img/s6.jpg" alt="Pilotenprofil"><figcaption>Versicherungen, Registrierungen und Vereine im Pilotenprofil</figcaption></figure>
+</div>
+<div class="tip"><b>Am Flugplatz praktisch:</b> Bei einer Kontrolle hast du Versicherungskarte und Registrierung immer auf dem Handy dabei.</div>
+</section>
+
+<section class="chapter" id="qr">
+<h2><span class="num">19</span>QR-Etiketten <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>Mit <span class="ui">▦ QR-Etikett</span> in der Übersicht druckst du Etiketten für dein Modell. Sie enthalten einen QR-Code, den Modellnamen und wahlweise deinen Namen, deine Telefonnummer und deine Registrierungsnummer, z.B. für die vorgeschriebene Kennzeichnung oder damit ein Finder dich erreicht.</p>
+<ol class="steps">
+<li>Unter <b>Inhalt</b> wählen, was auf die Etikette kommt: <span class="ui">Vor- &amp; Nachname</span>, <span class="ui">Telefon</span>, <span class="ui">Registrierungsnr.</span>. Bei mehreren Registrierungen wählst du die passende aus.</li>
+<li>Den <b>Etikettenbogen</b> wählen: Avery Zweckform L7651, L7160, L7163, L7173, L7165, 3474, 3475, 3481, 3424, 3425, 3427 oder <span class="ui">Eigenes Format …</span> mit eigenen Massen.</li>
+<li><b>Start bei Etikett</b> für angebrauchte Bögen und die <b>Anzahl</b> festlegen.</li>
+<li><span class="ui">🖨 PDF erstellen</span> und das PDF drucken oder teilen.</li>
+</ol>
+<p>Scannst du den QR-Code mit der Kamera deines Handys, öffnet sich das Modell direkt in RC-Hangar.</p>
+</div>
+<figure class="phone"><img src="img/s7.jpg" alt="QR-Etikette"><figcaption>Vorschau der Etikette und Auswahl des Etikettenbogens</figcaption></figure>
+</div>
+<div class="tip"><b>Richtig drucken:</b> Zuerst mit <span class="ui">Testdruck mit Rahmen</span> auf normales Papier drucken und gegen den Etikettenbogen ans Licht halten. Im Druckdialog immer „Tatsächliche Grösse“ bzw. „100 %“ wählen. Name, Telefon und Registrierung ergänzt du im Pilotenprofil.</div>
+</section>
+
+<section class="chapter" id="inserat">
+<h2><span class="num">20</span>Verkaufsinserat <span class="tier pro">Pro</span></h2>
+<div class="withfig">
+<div>
+<p>Soll ein Modell weg, erstellt RC-Hangar das Inserat aus deinen Daten. Tippe in der Übersicht auf <span class="ui">🏷 Inserat</span>.</p>
+<ol class="steps">
+<li><b>Plattform</b> wählen: Allgemein (WhatsApp, Facebook, Vereins-Chat), Ricardo, Tutti oder modellbauboerse.ch.</li>
+<li><b>Zustand</b>: Neuwertig, Sehr gut, Gut, Gebraucht oder Defekt / Bastler.</li>
+<li><b>Lieferumfang</b>: Komponenten an- oder abwählen, die mitverkauft werden.</li>
+<li><b>Preis</b>: Die App zeigt den Neuwert des Lieferumfangs und schlägt einen Preis vor (40 bis 80 % vom Neuwert, schön gerundet). Du kannst den Preis frei überschreiben und wählen, ob der Neupreis (bei Occasionen der Kaufpreis) im Text erwähnt wird.</li>
+<li><b>Übergabe</b>: Abholung oder Versand, nur Abholung oder Versand, dazu Standort und ein zusätzlicher Text.</li>
+<li><b>Fotos</b>: antippen zum Aus- oder Abwählen.</li>
+</ol>
+<p>Die <b>Vorschau</b> zeigt Titel und Text mit technischen Daten und Ausrüstung.</p>
+</div>
+<figure class="phone"><img src="img/s8.jpg" alt="Inserat"><figcaption>Vorschau eines Inserats mit Text aus den Modelldaten</figcaption></figure>
+</div>
+<h3>Inserat veröffentlichen</h3>
+<p><b>Allgemein:</b> <span class="ui">📋 Text kopieren</span> oder <span class="ui">↗ Teilen (WhatsApp, Mail …)</span>.</p>
+<p><b>Ricardo, Tutti, modellbauboerse.ch:</b> Die App führt dich in Schritten durch: <span class="ui">1. Titel kopieren</span>, <span class="ui">2. Beschreibung kopieren</span>, <span class="ui">3. Preis kopieren</span>, <span class="ui">4. Fotos in die Galerie</span> und die Plattform öffnen. Füge die Teile dort in die passenden Felder ein.</p>
+<h3>Fotos in die Galerie</h3>
+<p><span class="ui">🖼 Fotos in die Galerie</span> legt die gewählten Fotos in der richtigen Reihenfolge in einen Ordner deiner Wahl. Beim ersten Mal wählst du den Ordner einmalig aus, am besten legst du unter „Pictures“ einen neuen Ordner „RC-Hangar Inserat“ an. RC-Hangar merkt sich die Wahl. Bei jedem neuen Inserat werden die Fotos des letzten Inserats dort ersetzt. Auf der Inserate-Plattform öffnest du dann einfach diesen Ordner und wählst alle Bilder aus.</p>
+<div class="tip"><b>Einzelnes Foto teilen:</b> In der Fotoauswahl lange auf ein Bild drücken. Den Standort für Inserate und den Standard-Preisvorschlag stellst du in den <a href="#einstellungen">Einstellungen</a> ein.</div>
+</section>
+
+<section class="chapter" id="teilen">
+<h2><span class="num">21</span>Modelle teilen <span class="tier pro">Pro</span></h2>
+<p>Du kannst ein Modell als Datei an einen Kollegen weitergeben, z.B. beim Verkauf, oder es auf ein zweites Gerät übertragen. Tippe in der Übersicht auf <span class="ui">⇪ Modell exportieren / teilen</span> und wähle:</p>
+<ul>
+<li><b>Zum Weitergeben</b>: Fotos, Daten, Komponenten und Konfigurationen, aber <b>ohne Preise, Rechnungen und Zulassung</b>.</li>
+<li><b>Vollständig</b>: alles, z.B. für dein eigenes zweites Gerät.</li>
+</ul>
+<p>Es entsteht eine Datei <b>„Modellname.rchangar“</b>, die du per WhatsApp, Mail oder über einen Ordner verschickst.</p>
+<h3>Modell importieren</h3>
+<p>Wer die Datei in WhatsApp, Mail oder im Download-Ordner antippt, kann sie direkt mit RC-Hangar öffnen: Das Modell wird als neues Modell „in den Hangar gerollt“. Alternativ im Hangar oben <span class="ui">⇩ Import</span> tippen und die Datei wählen. Der Import ist ebenfalls ab Pro möglich.</p>
+</section>
+
+<section class="chapter" id="suche">
+<h2><span class="num">22</span>Suche <span class="tier free">Free</span></h2>
+<p><span class="ui">🔍 Suche</span> im Hangar durchsucht Modelle, verbaute Komponenten, Lager und Wunschliste, Akkus, Bauberichte und Konfigurationen. Ab zwei Buchstaben erscheinen die Treffer nach Bereich gruppiert. So findest du schnell heraus, in welchem Modell ein bestimmter Regler steckt oder wo der Akku A12 zuletzt geflogen ist.</p>
+</section>
+
+<section class="chapter" id="sicherung">
+<h2><span class="num">23</span>Lokale Datensicherung <span class="tier free">Free</span></h2>
+<p>Da alle Daten auf dem Handy liegen, solltest du regelmässig eine Sicherung machen, spätestens vor einem Handywechsel oder Werksreset.</p>
+<h3>Sicherung erstellen</h3>
+<ol class="steps">
+<li><span class="ui">⚙ Einstellungen</span> öffnen, nach unten zu <b>Datensicherung</b>.</li>
+<li><span class="ui">⬆ Sicherung exportieren</span>: Alle Modelle, Fotos und Dateien werden in eine ZIP-Datei gepackt.</li>
+<li>Die Datei an einem sicheren Ort ablegen, z.B. in Google Drive, per Mail an dich selbst oder auf dem PC.</li>
+</ol>
+<h3>Sicherung wiederherstellen</h3>
+<p><span class="ui">⬇ Sicherung wiederherstellen</span> und die ZIP-Datei wählen. <b>Achtung:</b> Alle aktuellen Daten in der App werden durch die Sicherung ersetzt.</p>
+<div class="note">Die lokale Sicherung ist nicht verschlüsselt. Bewahre die ZIP-Datei so auf, dass nur du Zugriff hast; sie kann Rechnungen und Ausweise enthalten. Die automatische Android-Sicherung ist für RC-Hangar bewusst ausgeschaltet.</div>
+</section>
+
+<section class="chapter" id="cloud">
+<h2><span class="num">24</span>Konto und Cloud-Sicherung <span class="tier master">Master</span></h2>
+<p>Mit Master sicherst du den ganzen Hangar in der Cloud, auf Wunsch automatisch jeden Tag. Ideal beim Handywechsel oder wenn das Handy verloren geht. Du findest die Funktion unter <span class="ui">⚙ Einstellungen → Konto &amp; Cloud</span>.</p>
+<h3>Anmelden ohne Passwort</h3>
+<ol class="steps">
+<li>E-Mail-Adresse eingeben und <span class="ui">Anmeldelink senden</span> tippen.</li>
+<li>Die E-Mail <b>auf demselben Handy</b> öffnen und auf den Link tippen. RC-Hangar öffnet sich und du bist angemeldet. Kommt nichts an, schau im Spam-Ordner nach.</li>
+</ol>
+<p>Bist du neu, wird das Konto automatisch angelegt.</p>
+<h3>Sicherungs-Passwort festlegen</h3>
+<p>Bevor etwas in die Cloud geht, legst du ein <b>Sicherungs-Passwort</b> fest (mindestens 8 Zeichen, Buchstaben und Zahlen). Damit wird jede Sicherung schon auf dem Handy verschlüsselt (Ende-zu-Ende, AES-256). In der Cloud liegen nur unlesbare Daten, auch wir können sie nicht öffnen.</p>
+<div class="warn"><b>Wichtig:</b> Notiere das Sicherungs-Passwort an einem sicheren Ort. Ohne Passwort kann niemand die Sicherung wiederherstellen, auch der Support nicht. Änderst du das Passwort, werden neue Sicherungen mit dem neuen Passwort verschlüsselt; ältere lassen sich weiterhin nur mit dem alten öffnen.</div>
+<h3>Sichern</h3>
+<ul>
+<li><span class="ui">Jetzt sichern</span> lädt sofort eine verschlüsselte Sicherung hoch.</li>
+<li><span class="ui">Automatisch täglich sichern</span>: RC-Hangar sichert beim Öffnen der App, wenn die letzte Sicherung älter als 24 Stunden ist.</li>
+<li>In der Cloud bleiben die <b>letzten 5 Sicherungen</b>. Die Liste zeigt Datum, Anzahl Modelle, Grösse und Gerät; verschlüsselte Sicherungen tragen ein 🔒.</li>
+</ul>
+<h3>Auf einem neuen Handy wiederherstellen</h3>
+<ol class="steps">
+<li>RC-Hangar installieren, Master aktivieren (über <span class="ui">Käufe wiederherstellen</span> mit demselben Google-Konto).</li>
+<li>Unter <span class="ui">Konto &amp; Cloud</span> mit derselben E-Mail anmelden.</li>
+<li>Die gewünschte Sicherung antippen, das Sicherungs-Passwort eingeben und <span class="ui">Entschlüsseln und wiederherstellen</span>.</li>
+</ol>
+<p>Alle Daten auf dem Gerät werden dabei durch die Sicherung ersetzt.</p>
+<h3>Konto löschen</h3>
+<p>Möchtest du dein Konto und alle Cloud-Sicherungen löschen, schreibe an <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Details unter <a href="https://rc-hangar.ch/konto-loeschen.html">rc-hangar.ch/konto-loeschen</a>.</p>
+</section>
+
+<section class="chapter" id="einstellungen">
+<h2><span class="num">25</span>Einstellungen und Darstellung</h2>
+<p>Öffne die Einstellungen im Hangar mit <span class="ui">⚙</span>.</p>
+<h3>Allgemein <span class="tier free">Free</span></h3>
+<ul>
+<li><b>Währung</b>: CHF, EUR oder USD. Gilt für alle Preise in der App.</li>
+<li><b>Standard-Preisvorschlag</b>: wie viel Prozent vom Neuwert das Inserat vorschlägt (Standard 60 %).</li>
+<li><b>Standort für Inserate</b>: z.B. „8400 Winterthur“.</li>
+</ul>
+<h3>Darstellung <span class="tier pro">Pro</span></h3>
+<ul>
+<li><b>Modus</b>: 🌙 Dunkel, ☀️ Hell oder 📱 Wie Handy.</li>
+<li><b>Akzentfarbe</b>: Gelb, Orange, Rot, Blau, Grün, Türkis, Violett oder Pink.</li>
+</ul>
+<p>Mit <span class="ui">Übernehmen (App startet neu)</span> wird die neue Darstellung aktiv.</p>
+<h3>Weitere Bereiche</h3>
+<p><b>Deine Stufe</b> (Stufen vergleichen und wechseln), <b>Konto &amp; Cloud</b> (<a href="#cloud">Kapitel 24</a>) und <b>Datensicherung</b> (<a href="#sicherung">Kapitel 23</a>). Ganz unten steht die Versionsnummer der App.</p>
+</section>
+
+<section class="chapter" id="stufen">
+<h2><span class="num">26</span>Stufen und Abos</h2>
+<p>RC-Hangar gibt es in drei Stufen. Pro und Master sind Abos über Google Play, monatlich oder jährlich, und lassen sich <b>7 Tage gratis testen</b>.</p>
+<div class="tiers">
+<div class="tcard free"><h4>Free</h4><div class="price">Gratis</div></div>
+<div class="tcard pro"><h4>Pro</h4><div class="price">CHF 2.90 / Monat<br>oder CHF 24.90 / Jahr</div></div>
+<div class="tcard master"><h4>Master</h4><div class="price">CHF 5.90 / Monat<br>oder CHF 49.90 / Jahr</div></div>
+</div>
+<table class="t matrix">
+<tr><th>Funktion</th><th>Free</th><th>Pro</th><th>Master</th></tr>
+<tr><td>Modelle mit Fotos und Komponenten</td><td>bis 5</td><td>unbegrenzt</td><td>unbegrenzt</td></tr>
+<tr><td>Sender-Backups, Flybarless- und FC-Konfigurationen</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Checkliste vor dem Flug und To-do-Liste</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Akkus mit Zyklen</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Flug-Logbuch</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>QR-Etiketten</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Suche, lokale Datensicherung</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Wartungsplan</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Baubericht</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Zulassung für Grossmodelle ab 25 kg</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Pilotenprofil: Versicherungen, Registrierungen, Vereine</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Rechnungen als PDF oder Foto ablegen</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Flugstatistik mit Export (PDF / CSV)</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Stoppuhr mit GPS</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Modelle teilen und importieren</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Verkaufsinserat</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Lager, Ersatzteile und Wunschliste</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Darstellung anpassen</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Rechnungen mit KI auslesen</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Ausweise und Karten mit KI auslesen</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Login mit Cloud-Sicherung</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Wettbewerbe</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Früher Zugang zu neuen Funktionen</td><td>–</td><td>–</td><td>✓</td></tr>
+</table>
+<h3>Abo abschliessen, wechseln, kündigen</h3>
+<ul>
+<li>Tippe im Hangar auf das Stufen-Abzeichen oder in den Einstellungen auf <b>Deine Stufe</b>. Wähle bei Pro oder Master den gewünschten Preis und bestätige in Google Play.</li>
+<li>Das Abo verwaltest oder kündigst du in Google Play unter <b>Abos</b> (in der App: <span class="ui">Abo verwalten</span>). Kündigst du während der Gratis-Testwoche, bezahlst du nichts.</li>
+<li>Neues Handy oder App neu installiert? <span class="ui">Käufe wiederherstellen</span> schaltet dein Abo mit demselben Google-Konto wieder frei.</li>
+<li>Läuft ein Abo aus, bleiben alle Daten erhalten. Funktionen der höheren Stufe werden gesperrt, bis du wieder abonnierst.</li>
+</ul>
+</section>
+
+<section class="chapter" id="faq">
+<h2><span class="num">27</span>Datenschutz, Tipps und Hilfe</h2>
+<h3>Datenschutz in Kürze</h3>
+<ul>
+<li>Deine Daten liegen auf deinem Handy. Es gibt keine Werbung und kein Tracking.</li>
+<li>Ins Internet gehen nur: Rechnungen, die du mit KI auslesen lässt (Master), Katalog-Einträge, die du neu hinzufügst (nur Hersteller und Typ), sowie verschlüsselte Cloud-Sicherungen (Master).</li>
+<li>Für Fotos braucht RC-Hangar keine Berechtigung auf deine ganze Galerie. Bilder wählst du über die Auswahl von Android aus.</li>
+<li>Die vollständige Datenschutzerklärung findest du auf <a href="https://rc-hangar.ch/datenschutz.html">rc-hangar.ch/datenschutz</a>.</li>
+</ul>
+<h3>Häufige Fragen</h3>
+<dl class="faq">
+<dt>Ich wechsle das Handy. Wie nehme ich meine Daten mit?</dt>
+<dd>Mit Master über die Cloud-Sicherung (<a href="#cloud">Kapitel 24</a>). Sonst in den Einstellungen eine lokale Sicherung exportieren, die ZIP-Datei z.B. in Google Drive speichern und auf dem neuen Handy wiederherstellen (<a href="#sicherung">Kapitel 23</a>).</dd>
+<dt>Ich habe das Sicherungs-Passwort vergessen.</dt>
+<dd>Verschlüsselte Cloud-Sicherungen lassen sich ohne Passwort nicht öffnen, auch nicht durch uns. Solange die Daten noch auf deinem Handy sind, lege ein neues Passwort fest und mache sofort eine neue Sicherung.</dd>
+<dt>Der Anmeldelink kommt nicht an.</dt>
+<dd>Prüfe den Spam-Ordner und die Schreibweise der E-Mail-Adresse. Fordere mit <span class="ui">Andere E-Mail oder neuen Link anfordern</span> einen neuen Link an. Öffne den Link auf dem Handy, auf dem RC-Hangar installiert ist.</dd>
+<dt>Warum fehlt bei meinem Modell der Reiter „Zulassung“?</dt>
+<dd>Er erscheint nur, wenn das Gewicht des Modells 25 000 g oder mehr beträgt. Trage das Gewicht unter <span class="ui">✎ Bearbeiten</span> ein.</dd>
+<dt>Die Etiketten sind beim Drucken verschoben.</dt>
+<dd>Im Druckdialog „Tatsächliche Grösse“ bzw. „100 %“ wählen und einen Testdruck mit Rahmen machen. Passt der Bogen nicht zu einer Vorlage, nutze <span class="ui">Eigenes Format …</span> mit den Massen von der Verpackung.</dd>
+<dt>Wird ein Akku-Zyklus automatisch gezählt?</dt>
+<dd>Ja, jedes Mal, wenn du den Akku bei einem Flug auswählst. Zyklen vor der Erfassung trägst du beim Akku unter <b>Zyklen vorher</b> ein.</dd>
+<dt>Kann ich RC-Hangar auf dem iPhone nutzen?</dt>
+<dd>Zurzeit gibt es RC-Hangar für Android. Eine iPhone-Version ist geplant.</dd>
+</dl>
+<h3>Kontakt</h3>
+<div class="contact">
+<p><b>Modellflug Kompetenzcenter Schweiz GmbH</b><br>Wysshüslistrasse 11, 6207 Nottwil<br>E-Mail: <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a><br>Web: <a href="https://rc-hangar.ch">rc-hangar.ch</a></p>
+<p>Fragen, Fehler oder Ideen für neue Funktionen? Schreib uns, wir freuen uns über jede Rückmeldung.</p>
+</div>
+</section>
