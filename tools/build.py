@@ -89,7 +89,7 @@ def index_body(L, lang):
 <img src="/logo.svg" alt="RC-Hangar Logo">
 <h1>RC-<span>Hangar</span></h1>
 <p>{U["hero"]}</p>
-<span class="badge">{U["badge"]}</span>
+<a class="badge" href="https://play.google.com/store/apps/details?id=ch.rchangar.app&amp;hl={lang}" style="text-decoration:none">{U["badge"]}</a>
 <p style="margin-top:16px;font-size:16px"><a href="{url(lang, "handbuch.html")}">{U["zum_handbuch"]}</a> · <a href="{pdf_link(lang)}">{U["pdf"]}</a></p>
 </section>
 <div class="grid">
