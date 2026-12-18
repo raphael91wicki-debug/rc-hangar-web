@@ -1,9 +1,9 @@
 <section class="chapter" id="willkommen">
 <h2><span class="num">1</span>Willkommen bei RC-Hangar</h2>
 <p class="lead">RC-Hangar ist dein digitaler Hangar für RC-Flugzeuge, Helikopter, Segler und Multicopter. Die App hält alles fest, was zu deinen Modellen gehört: Fotos, verbaute Komponenten mit Kaufdatum und Preis, Sender-Backups und Flybarless-Konfigurationen, Flüge, Wartung, Akkus, Rechnungen und vieles mehr.</p>
-<p>Dieses Handbuch beschreibt alle Funktionen der App in der Version 1.7. Die Kapitel sind so aufgebaut, wie du die App im Alltag benutzt: zuerst den Hangar einrichten, dann Modelle erfassen, fliegen, warten und am Ende vielleicht verkaufen.</p>
+<p>Dieses Handbuch beschreibt alle Funktionen der App in der Version 1.8. Die Kapitel sind so aufgebaut, wie du die App im Alltag benutzt: zuerst den Hangar einrichten, dann Modelle erfassen, fliegen, warten und am Ende vielleicht verkaufen.</p>
 <div class="grid2">
-<div class="info"><h4>Deine Daten bleiben bei dir</h4><p>Alle Modelle, Fotos und Dateien werden lokal auf deinem Handy gespeichert. Für die meisten Funktionen brauchst du weder Internet noch ein Konto. Online gehen nur die KI-Rechnungserkennung, der gemeinsame Hersteller-Katalog und die freiwillige Cloud-Sicherung.</p></div>
+<div class="info"><h4>Deine Daten bleiben bei dir</h4><p>Alle Modelle, Fotos und Dateien werden lokal auf deinem Handy gespeichert. Für die meisten Funktionen brauchst du weder Internet noch ein Konto. Online gehen nur die KI-Erkennung von Rechnungen und Karten, der gemeinsame Hersteller-Katalog und die freiwillige Cloud-Sicherung.</p></div>
 <div class="info"><h4>Drei Stufen</h4><p><b>Free</b> ist gratis und reicht für bis zu 5 Modelle. <b>Pro</b> und <b>Master</b> sind Abos mit vielen Zusatzfunktionen und lassen sich 7 Tage gratis testen. Die Übersicht findest du in <a href="#stufen">Kapitel 26</a>.</p></div>
 </div>
 <h3>So liest du dieses Handbuch</h3>
@@ -224,7 +224,7 @@
 <li><span class="ui">✎ Bearbeiten</span>: ein Punkt pro Zeile, frei änderbar.</li>
 </ul>
 <h3>SMV Sicherheit im Modellflug</h3>
-<p>Unter der Checkliste findest du den Knopf <span class="ui">🛡 SMV Sicherheit im Modellflug</span>. Beim ersten Antippen hinterlegst du einmalig das PDF „Sicherheit im Modellflug“ (z.B. das Merkblatt des SMV). Danach öffnet es sich bei allen Modellen mit einem Tipp. Lange drücken ersetzt das PDF.</p>
+<p>Unter der Checkliste findest du den Knopf <span class="ui">🛡 SMV Sicherheit im Modellflug</span>. Er öffnet das Safety Kompendium des Schweizerischen Modellflugverbands (SMV) als PDF. Es ist fest in der App eingebaut und funktioniert auch ohne Internet.</p>
 </section>
 
 <section class="chapter" id="todo">
@@ -332,8 +332,8 @@
 <li><b>Zertifikate &amp; Nachweise</b>: weitere Dokumente wie Kenntnisnachweis oder Drohnenausweis.</li>
 </ul>
 <p>Du kannst beliebig viele Versicherungen, Registrierungen und Vereine erfassen. Auch hier warnt die App vor ablaufenden Einträgen.</p>
-<h3>Karten fotografieren</h3>
-<p>Beim Fotografieren einer Karte erscheint ein Rahmen im Kartenformat. Richte ihn auf die Karte aus, die App schneidet das Bild direkt zu. <span class="tier master">Master</span> Zusätzlich liest die KI Organisation, Nummer und Gültigkeit von der Karte und füllt leere Felder aus. Bitte die Angaben kurz prüfen.</p>
+<h3>Karten scannen</h3>
+<p>Mit <span class="ui">📷 Kamera</span> öffnet sich der Kartenscanner mit einem Rahmen im Kartenformat. Lege die Karte in den Rahmen, am besten auf einen dunklen, ruhigen Hintergrund. Die App erkennt die Kartenränder und richtet auch schräg fotografierte Karten automatisch gerade. Werden die Ränder nicht sicher erkannt, schneidet sie das Bild am Rahmen zu. <span class="tier master">Master</span> Zusätzlich liest die KI Organisation, Nummer und Gültigkeit von der Karte und füllt leere Felder aus. Bitte die Angaben kurz prüfen.</p>
 </div>
 <figure class="phone"><img src="img/s6.jpg" alt="Pilotenprofil"><figcaption>Versicherungen, Registrierungen und Vereine im Pilotenprofil</figcaption></figure>
 </div>
@@ -446,6 +446,8 @@
 <section class="chapter" id="einstellungen">
 <h2><span class="num">25</span>Einstellungen und Darstellung</h2>
 <p>Öffne die Einstellungen im Hangar mit <span class="ui">⚙</span>.</p>
+<h3>Sprache <span class="tier free">Free</span></h3>
+<p>Ganz oben unter <b>Sprache · Langue · Lingua · Language</b> wählst du Deutsch, Français, Italiano oder English. Mit <b>Automatisch (Handysprache)</b> folgt RC-Hangar der Sprache deines Handys. Mit <span class="ui">Übernehmen (App startet neu)</span> wird die neue Sprache aktiv. Deine Daten bleiben dabei unverändert.</p>
 <h3>Allgemein <span class="tier free">Free</span></h3>
 <ul>
 <li><b>Währung</b>: CHF, EUR oder USD. Gilt für alle Preise in der App.</li>
@@ -510,7 +512,7 @@
 <h3>Datenschutz in Kürze</h3>
 <ul>
 <li>Deine Daten liegen auf deinem Handy. Es gibt keine Werbung und kein Tracking.</li>
-<li>Ins Internet gehen nur: Rechnungen, die du mit KI auslesen lässt (Master), Katalog-Einträge, die du neu hinzufügst (nur Hersteller und Typ), sowie verschlüsselte Cloud-Sicherungen (Master).</li>
+<li>Ins Internet gehen nur: Rechnungen und Karten, die du mit KI auslesen lässt (Master), Katalog-Einträge, die du neu hinzufügst (nur Hersteller und Typ), sowie verschlüsselte Cloud-Sicherungen (Master).</li>
 <li>Für Fotos braucht RC-Hangar keine Berechtigung auf deine ganze Galerie. Bilder wählst du über die Auswahl von Android aus.</li>
 <li>Die vollständige Datenschutzerklärung findest du auf <a href="https://rc-hangar.ch/datenschutz.html">rc-hangar.ch/datenschutz</a>.</li>
 </ul>

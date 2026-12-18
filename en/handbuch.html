@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide – RC-Hangar</title>
+<meta name="description" content="User guide for the RC-Hangar app: every feature explained step by step, also as a PDF.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="/en/"><img src="/logo.svg" alt="">RC-Hangar</a><nav><a href="/en/">Home</a><a href="/en/handbuch.html" aria-current="page">Manual</a><a href="/en/datenschutz.html">Privacy</a><a href="/en/konto-loeschen.html">Delete account</a><a href="/en/impressum.html">Legal notice</a></nav><div class="lang" aria-label="Language"><a href="/handbuch.html" hreflang="de" lang="de">DE</a><a href="/fr/handbuch.html" hreflang="fr" lang="fr">FR</a><a href="/it/handbuch.html" hreflang="it" lang="it">IT</a><a href="/en/handbuch.html" hreflang="en" lang="en" aria-current="true">EN</a></div></div></header>
+<main class="doc hb">
+
+<h1>User guide</h1>
+<p class="stand">For RC-Hangar version 1.8 · Updated December 2026</p>
+<p><a class="dl" href="/media/RC-Hangar-Handbuch-en.pdf" download>⬇ Download the user guide as PDF</a></p>
+<div class="hbtoc" role="navigation" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#willkommen">Welcome to RC-Hangar</a></li><li><a href="#start">Getting started</a></li><li><a href="#hangar">The hangar</a></li><li><a href="#modelle">Recording and managing models</a></li><li><a href="#komponenten">Components</a></li><li><a href="#konfig">Transmitter backups and configurations</a></li><li><a href="#rechnungen">Invoices and AI invoice reading</a></li><li><a href="#logbuch">Logbook and statistics</a></li><li><a href="#stoppuhr">Stopwatch with GPS</a></li><li><a href="#checkliste">Pre-flight checklist</a></li><li><a href="#todo">To-do list</a></li><li><a href="#wartung">Maintenance plan</a></li><li><a href="#akkus">Batteries</a></li><li><a href="#lager">Stock and wish list</a></li><li><a href="#bau">Build log</a></li><li><a href="#zulassung">Approval for large models from 25 kg</a></li><li><a href="#wettbewerbe">Competitions</a></li><li><a href="#pilot">Pilot profile</a></li><li><a href="#qr">QR labels</a></li><li><a href="#inserat">Sales listing</a></li><li><a href="#teilen">Sharing models</a></li><li><a href="#suche">Search</a></li><li><a href="#sicherung">Local backup</a></li><li><a href="#cloud">Account and cloud backup</a></li><li><a href="#einstellungen">Settings and appearance</a></li><li><a href="#stufen">Plans and subscriptions</a></li><li><a href="#faq">Data protection, tips and help</a></li></ol></div>
+<section class="chapter" id="willkommen">
+<h2><span class="num">1</span>Welcome to RC-Hangar</h2>
+<p class="lead">RC-Hangar is your digital hangar for RC planes, helicopters, gliders and multicopters. The app records everything about your models: photos, installed components with purchase date and price, transmitter backups and flybarless setups, flights, maintenance, batteries, invoices and much more.</p>
+<p>This manual describes all functions of the app in version 1.8. The chapters follow everyday use: first set up the hangar, then record models, fly, maintain them and perhaps one day sell them.</p>
+<div class="grid2">
+<div class="info"><h4>Your data stays yours</h4><p>All models, photos and files are stored locally on your phone. For most functions you need neither internet nor an account. Only the AI reading of invoices and cards, the shared manufacturer catalogue and the optional cloud backup go over the internet.</p></div>
+<div class="info"><h4>Three plans</h4><p><b>Free</b> costs nothing and is enough for up to 5 models. <b>Pro</b> and <b>Master</b> are subscriptions with many more functions and can be tried free for 7 days. The overview is in <a href="#stufen">chapter 26</a>.</p></div>
+</div>
+<h3>How to read this manual</h3>
+<p>Next to each heading you see the plan from which a function is included: <span class="tier free">Free</span> <span class="tier pro">Pro</span> <span class="tier master">Master</span>. If a function is not included in your plan, the app shows a lock 🔒 in its place and tells you which plan unlocks it.</p>
+<div class="tip"><b>Tip:</b> buttons and labels in the app are <span class="ui">highlighted like this</span> in the text. The screenshots show the app in German; in English the screens look the same with translated texts.</div>
+</section>
+
+<section class="chapter" id="start">
+<h2><span class="num">2</span>Getting started</h2>
+<h3>Installation</h3>
+<p>RC-Hangar is available for Android in the Google Play Store. Search for «RC-Hangar» and tap <span class="ui">Install</span>.</p>
+<h3>The first start</h3>
+<p>When you open the app, the hangar door opens and shows your hangar. On the first start the hangar is still empty. You don't need an account and can start right away. The app uses your phone's language; you can change it in the <a href="#einstellungen">settings</a>.</p>
+<h3>Your first model in three minutes</h3>
+<ol class="steps">
+<li>Tap <span class="ui">＋ Add model</span> at the bottom.</li>
+<li>Enter a <b>name</b> (e.g. «Extra 330 SC»), choose the <b>type</b> (plane, helicopter, glider, multicopter, other) and the <b>manufacturer</b>.</li>
+<li>Optionally add wingspan or rotor diameter, weight, status, purchase date and price, then tap <span class="ui">Save</span>.</li>
+<li>In the model, tap <span class="ui">＋ Add photo</span> at the top and take a picture or choose one from the gallery.</li>
+<li>Under <span class="ui">Components → ＋ New</span> record motor, ESC, servos, receiver and batteries.</li>
+</ol>
+<p>Done: your model is in the hangar, with a cover picture and total value.</p>
+<div class="tip"><b>Tip:</b> set up your <a href="#pilot">pilot profile</a> (Pro) right away. Name, phone and registration number then appear automatically on the <a href="#qr">QR labels</a>.</div>
+</section>
+
+<section class="chapter" id="hangar">
+<h2><span class="num">3</span>The hangar <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>The hangar is the start page of the app. Here you see all models at a glance.</p>
+<h3>Header</h3>
+<ul>
+<li><b>Plan badge</b> (FREE, PRO or MASTER): tapping it opens the plan overview.</li>
+<li><b>Pilot photo</b> or 👤: opens your pilot profile.</li>
+<li><span class="ui">⇩ Import</span>: imports a shared model (.rchangar file), see <a href="#teilen">chapter 21</a>.</li>
+<li><span class="ui">⚙</span>: opens the settings.</li>
+</ul>
+<h3>Key figures</h3>
+<p><b>Models</b> counts all models except sold ones. <b>Value</b> is the sum of purchase price and components of all unsold models. <b>Airtime</b> shows the total flight time from the logbook; tapping it opens the logbook of all models.</p>
+<h3>Toolbar</h3>
+<p><span class="ui">🔍 Search</span>, <span class="ui">⏱ Flight</span> (stopwatch, Pro), <span class="ui">🔋 Batteries</span>, <span class="ui">📦 Stock</span> and <span class="ui">☑ To-do</span> take you straight to the respective sections. On To-do a number shows how many items are still open across all models.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s1.jpg" alt="Hangar"><figcaption>The hangar with key figures, toolbar and filters</figcaption></figure>
+</div>
+<h3>Filters and model cards</h3>
+<p>If you have models of different types, filters appear (<span class="ui">All</span>, <span class="ui">✈ Plane</span>, <span class="ui">🚁 Helicopter</span> …). Each card shows the cover picture, name, type, manufacturer, number of components, open to-dos (☑ … open) and value. Models bought used are marked «Used». Sold models appear faded.</p>
+<h3>Changing the status directly</h3>
+<p>At the top right of each card is the status. Tap it to change it without detours:</p>
+<table class="t"><tr><th>Status</th><th>Meaning</th></tr>
+<tr><td><span class="st ready">Ready to fly</span></td><td>The model is operational.</td></tr>
+<tr><td><span class="st build">Under construction</span></td><td>Kit or conversion in progress.</td></tr>
+<tr><td><span class="st repair">Repair</span></td><td>Defective or being repaired.</td></tr>
+<tr><td><span class="st sold">Sold</span></td><td>Stays documented but no longer counts towards the hangar value.</td></tr></table>
+<p>If maintenance is due on a model, a red notice appears at the top and the card shows <b>🔧 maintenance due</b> or <b>🔧 maintenance soon</b> (Pro).</p>
+<div class="note"><b>Free:</b> the free version has room for 5 models. With the sixth model the app offers you Pro.</div>
+</section>
+
+<section class="chapter" id="modelle">
+<h2><span class="num">4</span>Recording and managing models <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<h3>Model data</h3>
+<table class="t">
+<tr><td><b>Name *</b></td><td>Required field, e.g. «Goblin 700».</td></tr>
+<tr><td><b>Type</b></td><td>Plane, helicopter, glider, multicopter or other.</td></tr>
+<tr><td><b>Manufacturer</b></td><td>Choose from the catalogue or enter freely.</td></tr>
+<tr><td><b>Wingspan / rotor Ø</b></td><td>In millimetres. For helicopters and multicopters the field is called rotor diameter.</td></tr>
+<tr><td><b>Weight</b></td><td>In grams. From 25,000 g the <a href="#zulassung">Approval</a> tab appears.</td></tr>
+<tr><td><b>Status</b></td><td>Ready to fly, Under construction, Repair, Sold.</td></tr>
+<tr><td><b>Purchase</b></td><td>Date and price of the kit or ARF. For a used model, the total price (see below).</td></tr>
+<tr><td><b>Notes</b></td><td>Free text, e.g. centre of gravity, throws, settings.</td></tr>
+</table>
+<p>You can change everything at any time with <span class="ui">✎ Edit</span>.</p>
+<h3>Used models</h3>
+<p>If you bought a model used, switch on <span class="ui">Bought used</span> when recording it. You then only enter the purchase date and the <b>total price</b> for the model including equipment. You can add components later; their prices are optional and are not added up. The overview then shows <b>Purchase price (used)</b> instead of the total value.</p>
+<h3>Photos</h3>
+<p>At the top of the model is the photo gallery. <span class="ui">＋ Add photo</span> opens the camera or gallery (several pictures at once are possible). Swipe sideways between pictures, tap to enlarge. A <b>long press</b> on a photo offers <span class="ui">Set as cover</span> and <span class="ui">Delete</span>.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s2.jpg" alt="Model detail"><figcaption>Model view with gallery, status, tabs and total value</figcaption></figure>
+</div>
+<h3>The tabs of a model</h3>
+<table class="t"><tr><th>Tab</th><th>Content</th><th>Plan</th></tr>
+<tr><td>Overview</td><td>Total value, shortcuts, data, components, configurations, invoices</td><td><span class="tier free">Free</span></td></tr>
+<tr><td>To-do</td><td>What still needs doing on the model (<a href="#todo">chapter 11</a>)</td><td><span class="tier free">Free</span></td></tr>
+<tr><td>Logbook</td><td>Flights of this model (<a href="#logbuch">chapter 8</a>)</td><td><span class="tier free">Free</span></td></tr>
+<tr><td>Maintenance</td><td>Maintenance plan and spare parts (<a href="#wartung">chapter 12</a>)</td><td><span class="tier pro">Pro</span></td></tr>
+<tr><td>Build log</td><td>Build documentation with photos and videos (<a href="#bau">chapter 15</a>)</td><td><span class="tier pro">Pro</span></td></tr>
+<tr><td>Approval</td><td>Only for models of 25 kg and more (<a href="#zulassung">chapter 16</a>)</td><td><span class="tier pro">Pro</span></td></tr>
+<tr><td>Competitions</td><td>Results and rankings (<a href="#wettbewerbe">chapter 17</a>)</td><td><span class="tier master">Master</span></td></tr>
+</table>
+<h3>Overview and total value</h3>
+<p>The <b>total value (new)</b> is the purchase price of the model plus all components (unit price × quantity). For a used model only the total price counts. Below it you find the shortcuts <span class="ui">🏷 Listing</span>, <span class="ui">✎ Edit</span>, <span class="ui">☑ Checklist</span>, <span class="ui">▦ QR label</span> and <span class="ui">⇪ Export / share model</span>.</p>
+<h3>Deleting a model</h3>
+<p>At the very bottom of the overview: <span class="ui">Delete model</span>. All photos, components and files of the model are permanently deleted. If you want to keep the history, set the status to <b>Sold</b> instead.</p>
+</section>
+
+<section class="chapter" id="komponenten">
+<h2><span class="num">5</span>Components <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>Components are all parts installed in a model. In the overview, tap <span class="ui">＋ New</span> under <b>Components</b>.</p>
+<ol class="steps">
+<li>Choose the <b>category</b>: motor, ESC, servo, battery, receiver, flybarless / gyro, flight controller / FC, propeller, main blades, tail blades, BEC, telemetry / sensor, camera / FPV, landing gear, spinner or miscellaneous.</li>
+<li>Choose the <b>manufacturer</b> and then <b>name / type</b> from the list. The types adapt to the chosen manufacturer.</li>
+<li>Enter <b>quantity</b> and <b>unit price</b>, e.g. 4 servos at CHF 89.–.</li>
+<li>Add <b>purchase date</b>, <b>dealer</b> and <b>notes</b> (serial number, warranty …).</li>
+</ol>
+<p>The list in the model shows category, manufacturer, type, purchase date, dealer and price, with the <b>component total</b> below. Tap a component to edit or delete it.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s3.jpg" alt="Components"><figcaption>Data and components with price, purchase date and dealer</figcaption></figure>
+</div>
+<h3>The shared manufacturer catalogue</h3>
+<p>The lists of manufacturers, types and dealers already contain many common brands. If something is missing, type it into the search field of the list and choose <span class="ui">＋ add «…» as manufacturer</span>. The entry is available to you immediately. With an internet connection it is also checked and, if correct, added to the shared catalogue for all users.</p>
+</section>
+
+<section class="chapter" id="konfig">
+<h2><span class="num">6</span>Transmitter backups and configurations <span class="tier free">Free</span></h2>
+<p>Under <b>Configurations</b> you keep the files that get a model running again quickly after a failure or a transmitter change: model memories of the transmitter, flybarless settings and flight controller configurations.</p>
+<ol class="steps">
+<li>In the overview, tap <span class="ui">＋ New</span> under <b>Configurations</b>.</li>
+<li>Choose the <b>kind</b>: transmitter, flybarless, flight controller (FC) or other.</li>
+<li>Enter <b>manufacturer / system</b> and the device (e.g. Jeti DS-24, VBar NEO).</li>
+<li><span class="ui">📂 Choose file</span> and pick the file from the phone, Google Drive or a USB stick.</li>
+<li>Add the backup date and a note (e.g. «after switch to 6S»), then <span class="ui">Save configuration</span>.</li>
+</ol>
+<p>With <span class="ui">Share / save</span> you get the file back later, e.g. by e-mail to your PC or into a folder.</p>
+<h3>Which file do I need?</h3>
+<p>Depending on the manufacturer, the app shows a matching hint 💡. A selection:</p>
+<table class="t small"><tr><th>System</th><th>File</th></tr>
+<tr><td>EdgeTX</td><td>Model file from /MODELS (.yml) or backup from EdgeTX Companion (.etx)</td></tr>
+<tr><td>OpenTX</td><td>Backup from OpenTX Companion (.otx) or .eepe/.bin</td></tr>
+<tr><td>Spektrum</td><td>Model file from the SD card (.SPM)</td></tr>
+<tr><td>Jeti</td><td>Model file from /Model (.jsn)</td></tr>
+<tr><td>Futaba</td><td>Model file from the SD card (e.g. MODEL folder)</td></tr>
+<tr><td>Graupner</td><td>Model file from the SD card (.mdl)</td></tr>
+<tr><td>FrSky (ETHOS)</td><td>Model file from /models (.bin)</td></tr>
+<tr><td>Mikado VBar / VBar Control</td><td>Backup via VControl software, vbar-control.com or the VBar software on the PC</td></tr>
+<tr><td>Rotorflight, Betaflight, INAV</td><td>In the Configurator, save «diff all» from the CLI as a text file</td></tr>
+<tr><td>BavarianDemon, Spirit, MSH Brain / iKon</td><td>Save the setup as a file in the respective PC software or app</td></tr>
+<tr><td>ArduPilot, PX4</td><td>Save parameters as a file from Mission Planner or QGroundControl</td></tr>
+</table>
+</section>
+
+<section class="chapter" id="rechnungen">
+<h2><span class="num">7</span>Invoices and AI invoice reading <span class="tier pro">Pro</span> <span class="tier master">Master</span></h2>
+<h3>Keeping invoices <span class="tier pro">Pro</span></h3>
+<p>Warranty, insurance or sale: with RC-Hangar you always have the receipts with the model. In the overview, tap <span class="ui">＋ New</span> under <b>Invoices &amp; documents</b>.</p>
+<ul>
+<li><span class="ui">📷 Camera</span>: photograph the invoice. Several pages? Simply photograph the next pages. A long press removes a page.</li>
+<li><span class="ui">🖼 Pictures</span>: choose photos from the gallery.</li>
+<li><span class="ui">📄 PDF</span>: choose a PDF invoice (e.g. from an e-mail attachment).</li>
+</ul>
+<p>Add title and date, then <span class="ui">Save only</span>. Photos are automatically combined into a PDF. In the model you can <span class="ui">Open</span>, share (⇪) or delete (✕) each document.</p>
+<div class="withfig">
+<div>
+<h3>Reading an invoice with AI <span class="tier master">Master</span></h3>
+<p>With Master the app reads the invoice for you: dealer, date, currency and all items with manufacturer, type, quantity and price.</p>
+<ol class="steps">
+<li>When recording, choose <span class="ui">✨ Save and read with AI</span>, or tap <span class="ui">✨ Read</span> on an invoice already saved.</li>
+<li>After 10–30 seconds the recognised items appear. Components are preselected, shipping costs and the like are not.</li>
+<li>Set or remove the ticks. If the model itself is recognised, under <b>Complete model data</b> you can take over empty fields (e.g. purchase price, manufacturer).</li>
+<li><span class="ui">Apply selected</span>: the items are saved as components with purchase date, dealer and price.</li>
+</ol>
+<div class="note"><b>Check briefly:</b> with hard-to-read receipts the AI can make mistakes. Everything remains editable. If the invoice is in a different currency than set in the app, the app points this out; prices are not converted.</div>
+<p class="small">For reading, the invoice is sent over a secure connection to our server and from there to an AI service. It is used only for reading. An internet connection is required.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s5.jpg" alt="Reading an invoice"><figcaption>Recognised items of an invoice, ready to apply</figcaption></figure>
+</div>
+</section>
+
+<section class="chapter" id="logbuch">
+<h2><span class="num">8</span>Logbook and statistics <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>In the <b>Logbook</b> tab of a model you record each flight. At the top you see the <b>total flight time</b>, the number of <b>flights</b>, the <b>average time</b>, the number of competition and show flights and, for jets, the turbine reading.</p>
+<h3>Logging a flight</h3>
+<ol class="steps">
+<li>Tap <span class="ui">＋ Log flight</span>.</li>
+<li>Enter <b>date</b> and <b>flying site</b> (e.g. «MG Zurich»).</li>
+<li>Enter the <b>flight time</b> in minutes and seconds.</li>
+<li>For turbines, optionally the <b>turbine run time total</b> (counter reading after the flight, in hours and minutes).</li>
+<li>Tap the <b>batteries used</b> so their cycles are counted (<a href="#akkus">chapter 13</a>).</li>
+<li>If applicable, set <span class="ui">🏆 Competition</span> or <span class="ui">🎪 Air show</span> to YES and add a note.</li>
+</ol>
+<p>Tap a flight in the list to edit or delete it.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s4.jpg" alt="Logbook"><figcaption>Logbook of a model with flight time and statistics</figcaption></figure>
+</div>
+<h3>Logbook of all models</h3>
+<p>In the hangar, tap the key figure <b>Airtime ›</b>. Here you see all flights of all models with the same key figures.</p>
+<h3>Exporting statistics <span class="tier pro">Pro</span></h3>
+<p><span class="ui">⇪ Statistics</span> creates a <b>PDF report</b> or an <b>Excel table (CSV)</b> for this model or for all models. Share the file directly by e-mail or WhatsApp or save it to Google Drive, e.g. as proof of flying for the club or insurance.</p>
+</section>
+
+<section class="chapter" id="stoppuhr">
+<h2><span class="num">9</span>Stopwatch with GPS <span class="tier pro">Pro</span></h2>
+<p>At the flying field the stopwatch is the fastest way. Start it in the hangar with <span class="ui">⏱ Flight</span>, in a model's logbook with <span class="ui">⏱ Start stopwatch</span> or right after ticking off the checklist.</p>
+<ol class="steps">
+<li>Choose the <b>model</b> (if you only have one, it is already selected).</li>
+<li>The <b>flying site</b> is determined by GPS. If you have flown at the same spot before (within about 1.5 km), the app takes the name from your earlier flights. You can always change it.</li>
+<li><span class="ui">▶ TAKE-OFF</span> at take-off, <span class="ui">■ LANDING</span> after landing. The screen stays on in the meantime.</li>
+<li>Tap the <b>batteries</b> used, optionally mark 🏆 Competition or 🎪 Air show.</li>
+<li><span class="ui">✓ Save flight</span>. The flight goes into the logbook with date, site, time and GPS position.</li>
+</ol>
+<p>The stopwatch is then ready for the next flight. The app counts how many flights you have saved in this session. <span class="ui">Done, go to logbook</span> ends the session.</p>
+<div class="tip"><b>Without GPS:</b> if you don't allow location access, the stopwatch still works. You then enter the flying site by hand.</div>
+</section>
+
+<section class="chapter" id="checkliste">
+<h2><span class="num">10</span>Pre-flight checklist <span class="tier free">Free</span></h2>
+<p>Each model has its own checklist. Open it in the overview with <span class="ui">☑ Checklist</span>. New models already have a suitable list, e.g. for planes:</p>
+<ul class="cols"><li>Batteries charged (flight and receiver)</li><li>Centre of gravity checked</li><li>Control throws and directions checked</li><li>Failsafe checked</li><li>Range check done</li><li>Propeller tight and undamaged</li></ul>
+<p>Helicopters, gliders and multicopters have their own templates (e.g. swashplate and pitch direction, wings secured, GPS fix / home point).</p>
+<ul>
+<li>Tap an item to tick it off. When all items are done, the phone gives a short buzz.</li>
+<li>With Pro, <span class="ui">⏱ Start flight (stopwatch)</span> then appears.</li>
+<li><span class="ui">↺ Reset</span> removes all ticks for the next flight.</li>
+<li><span class="ui">✎ Edit</span>: one item per line, freely editable.</li>
+</ul>
+<h3>SMV safety in model flying</h3>
+<p>Below the checklist you find the button <span class="ui">🛡 SMV safety in model flying</span>. It opens the Safety Kompendium of the Swiss Model Aircraft Association (SMV) as a PDF. It is built into the app and also works without internet. The document is available in German only.</p>
+</section>
+
+<section class="chapter" id="todo">
+<h2><span class="num">11</span>To-do list <span class="tier free">Free</span></h2>
+<p>What still needs doing on the model? In the <b>To-do</b> tab of each model you note open jobs, e.g. «replace aileron servo» or «re-check centre of gravity». The number in the tab shows how many items are still open.</p>
+<ul>
+<li>Enter a <b>new item</b> at the top and add it with <span class="ui">＋</span>.</li>
+<li><b>Tap</b> to tick an item off; completed items appear with the date under <b>Done</b>.</li>
+<li><b>Long press</b> to edit or delete.</li>
+<li><span class="ui">🧹 Remove completed</span> tidies up the list.</li>
+</ul>
+<h3>Overview of all models</h3>
+<p><span class="ui">☑ To-do</span> in the hangar shows all open items grouped by model. Tapping an item ticks it off directly, the model name opens the model's full list.</p>
+</section>
+
+<section class="chapter" id="wartung">
+<h2><span class="num">12</span>Maintenance plan <span class="tier pro">Pro</span></h2>
+<p>In the <b>Maintenance</b> tab you plan recurring jobs. The app counts flights and flight time from the logbook and warns you when something is due.</p>
+<ol class="steps">
+<li>Tap <span class="ui">＋ Add maintenance</span>.</li>
+<li>Choose a job <b>template</b>, e.g. «check / tension tail belt» (every 20 flights) or «turbine service» (every 25 hours), or enter <b>what needs doing</b> yourself.</li>
+<li>Enter one or more <b>intervals</b>: every … flights, every … flight hours, every … days. The job is due as soon as one of them is reached.</li>
+<li>Optionally: <b>last done</b> and a note (grease, torque, part number).</li>
+</ol>
+<h3>Display and completion</h3>
+<p>Each job shows the interval, last completion and status, e.g. «5 flights left» (green), «soon» (yellow, from 80 % of the interval) or «3 flights overdue» (red). Due jobs also appear in the hangar. After the job, tap <span class="ui">✓ Done</span>: the app takes today's date and the current flight count as the new starting point.</p>
+<h3>Spare parts for the model</h3>
+<p>Below the maintenance plan are <b>spare parts &amp; wishes</b> for this model from <a href="#lager">stock</a>.</p>
+</section>
+
+<section class="chapter" id="akkus">
+<h2><span class="num">13</span>Batteries <span class="tier free">Free</span></h2>
+<p>In the hangar via <span class="ui">🔋 Batteries</span>. The overview shows the number of active batteries, total cycles and, for each battery, cycles, internal resistance and last use.</p>
+<ol class="steps">
+<li>Tap <span class="ui">＋ Add battery</span>.</li>
+<li>Give it a <b>number / name</b> (e.g. «A12») and ideally stick it on the battery as a label too.</li>
+<li>Enter manufacturer, cells, capacity (mAh), C-rate and purchase date.</li>
+<li>Under <b>Condition</b>: <b>previous cycles</b> (if the battery is already used) and the <b>internal resistance</b> according to your charger.</li>
+</ol>
+<p>Each time you tap a battery for a flight, the app adds a cycle. On the next flight with the same model the last batteries used appear at the top.</p>
+<div class="tip"><b>Retire instead of delete:</b> if a battery is puffed or weak, tick <span class="ui">Retired</span>. It no longer appears when logging flights, but its statistics are kept.</div>
+</section>
+
+<section class="chapter" id="lager">
+<h2><span class="num">14</span>Stock and wish list <span class="tier pro">Pro</span></h2>
+<p>In the hangar via <span class="ui">📦 Stock</span>. Here you manage everything that is not installed («what's lying in the workshop») and what you still want to buy.</p>
+<ul>
+<li><b>📦 Stock</b>: spare parts and components with quantity, unit price, dealer and storage location. At the top you see the number of pieces and the <b>stock value</b>.</li>
+<li><b>⭐ Wish list</b>: planned purchases with dealer and price. At the top is the <b>budget</b>.</li>
+</ul>
+<p>A part can be general or belong to a model. Handy shortcuts:</p>
+<ul>
+<li><span class="ui">📦 Bought → to stock</span> moves a wish into stock.</li>
+<li><span class="ui">🔧 Install in model</span> takes a part over as a component into a model (with today's date) and deducts it from stock.</li>
+</ul>
+</section>
+
+<section class="chapter" id="bau">
+<h2><span class="num">15</span>Build log <span class="tier pro">Pro</span></h2>
+<p>In the <b>Build log</b> tab you document the build or larger conversions step by step. At the top you see the <b>total build time</b> and the number of entries.</p>
+<ol class="steps">
+<li>Tap <span class="ui">＋ New entry</span>.</li>
+<li>Enter date, <b>title</b> (e.g. «wings covered») and description (materials, glue, problems, tips).</li>
+<li>Enter the <b>time spent</b> in hours and minutes.</li>
+<li>With <span class="ui">📷 Photo</span>, <span class="ui">🎥 Video</span> (up to 5 minutes) or <span class="ui">🖼 Gallery</span> attach pictures and videos. A long press removes an element.</li>
+</ol>
+<p>A build log also helps when selling or as proof at the build inspection of large models.</p>
+</section>
+
+<section class="chapter" id="zulassung">
+<h2><span class="num">16</span>Approval for large models from 25 kg <span class="tier pro">Pro</span></h2>
+<p>If a model weighs 25 kg or more (field <b>Weight</b> ≥ 25,000 g), the <b>Approval</b> tab appears. There you keep all documents needed to operate a large model.</p>
+<ol class="steps">
+<li>Tap <span class="ui">＋ Add document</span>.</li>
+<li>Choose the kind: operating permit, inspection report, build inspection, insurance certificate, pilot competence certificate, photo inspection / model or miscellaneous.</li>
+<li>Enter title, date and optionally <b>Valid until</b>, then attach the file (PDF or photo).</li>
+</ol>
+<p>With an expiry date the app warns you in good time: <b>«Expires in … days»</b> from 60 days before expiry and then <b>«Expired since …»</b>. At the top of the tab you see how many documents have expired or are about to.</p>
+<div class="note">The app helps you keep the documents organised. Which permits your model needs is determined by the authorities (in Switzerland the FOCA) and your association.</div>
+</section>
+
+<section class="chapter" id="wettbewerbe">
+<h2><span class="num">17</span>Competitions <span class="tier master">Master</span></h2>
+<p>In the <b>Competitions</b> tab you collect your results with this model. At the top are the number of <b>events</b>, your <b>best placing</b> and the number of <b>podiums</b>.</p>
+<ol class="steps">
+<li>Tap <span class="ui">＋ Add competition</span>.</li>
+<li>Enter <b>event</b> (e.g. «Swiss Championship F3A»), date, <b>place</b> and <b>class</b>. For the class there are suggestions such as F3A aerobatics, F3C helicopter, F3N freestyle, F5J electric glider, F4 scale, jet or fun-fly.</li>
+<li><b>Result</b>: rank, number of participants and points.</li>
+<li>Add notes (weather, rounds, judges, remarks) and the <b>ranking</b> as PDF or photo.</li>
+</ol>
+<p>Podium places get a medal 🥇🥈🥉. Open rankings directly from the list.</p>
+</section>
+
+<section class="chapter" id="pilot">
+<h2><span class="num">18</span>Pilot profile <span class="tier pro">Pro</span></h2>
+<div class="withfig">
+<div>
+<p>In the hangar, tap 👤 or your photo at the top. The profile saves automatically.</p>
+<ul>
+<li><b>Photo</b>: with the camera or from the gallery, appears in the hangar.</li>
+<li><b>Contact</b>: first name, last name, street, postcode / town, phone, e-mail.</li>
+<li><b>Insurances</b> 🛡: insurer, policy number, valid until, note (e.g. sum insured) and the insurance card as photo or PDF.</li>
+<li><b>Registrations</b> 🪪: register / authority (e.g. FOCA, EASA), registration number, valid until and certificate. With <span class="ui">Print this number on the QR labels</span> you choose which number goes on the labels.</li>
+<li><b>Clubs</b> 🏁: club / association (e.g. SMV), membership number, note and membership card.</li>
+<li><b>Certificates &amp; proofs</b>: further documents such as proof of competence or drone licence.</li>
+</ul>
+<p>You can record as many insurances, registrations and clubs as you like. Here too the app warns you of expiry dates.</p>
+<h3>Scanning cards</h3>
+<p>With <span class="ui">📷 Camera</span> the card scanner opens with a frame in card format. Place the card in the frame, ideally on a dark, calm background. The app detects the edges of the card and automatically straightens even cards photographed at an angle. If the edges cannot be detected reliably, the image is cropped to the frame. <span class="tier master">Master</span> In addition, the AI reads organisation, number and validity from the card and fills in empty fields. Check the data briefly.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s6.jpg" alt="Pilot profile"><figcaption>Insurances, registrations and clubs in the pilot profile</figcaption></figure>
+</div>
+<div class="tip"><b>Handy at the field:</b> in case of an inspection you always have your insurance card and registration with you on your phone.</div>
+</section>
+
+<section class="chapter" id="qr">
+<h2><span class="num">19</span>QR labels <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
+<p>With <span class="ui">▦ QR label</span> in the overview you print labels for your model. They contain a QR code, the model name and optionally your name, phone number and registration number, e.g. for the mandatory marking or so that finders can reach you.</p>
+<ol class="steps">
+<li>Under <b>Content</b> choose what goes on the label: <span class="ui">First &amp; last name</span>, <span class="ui">Phone</span>, <span class="ui">Registration no.</span> If you have several registrations, choose the right one.</li>
+<li>Choose the <b>label sheet</b>: Avery Zweckform L7651, L7160, L7163, L7173, L7165, 3474, 3475, 3481, 3424, 3425, 3427 or <span class="ui">Custom format …</span> with your own dimensions.</li>
+<li>Set <b>Start at label</b> for partly used sheets and the <b>quantity</b>.</li>
+<li><span class="ui">🖨 Create PDF</span> and print or share the PDF.</li>
+</ol>
+<p>If you scan the QR code with the phone camera, the model opens directly in RC-Hangar.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s7.jpg" alt="QR label"><figcaption>Label preview and sheet selection</figcaption></figure>
+</div>
+<div class="tip"><b>Printing accurately:</b> first print with <span class="ui">Test print with frame</span> on plain paper and hold it against the label sheet in front of a light. In the print dialogue always choose «Actual size» or «100 %». Name, phone and registration are completed in the pilot profile.</div>
+</section>
+
+<section class="chapter" id="inserat">
+<h2><span class="num">20</span>Sales listing <span class="tier pro">Pro</span></h2>
+<div class="withfig">
+<div>
+<p>If a model has to go, RC-Hangar creates the listing from your data. In the overview, tap <span class="ui">🏷 Listing</span>.</p>
+<ol class="steps">
+<li>Choose the <b>platform</b>: general (WhatsApp, Facebook, club chat), Ricardo, Tutti or modellbauboerse.ch.</li>
+<li><b>Condition</b>: as new, very good, good, used or defective / for hobbyists.</li>
+<li><b>Scope of delivery</b>: select or deselect the components sold with it.</li>
+<li><b>Price</b>: the app shows the new value of the scope of delivery and suggests a price (40 to 80 % of the new value, rounded). You can change the price freely and choose whether the new price (for a used model the purchase price) is mentioned in the text.</li>
+<li><b>Handover</b>: pick-up or shipping, pick-up only or shipping only, with location and an additional text.</li>
+<li><b>Photos</b>: tap to select or deselect.</li>
+</ol>
+<p>The <b>preview</b> shows title and text with technical data and equipment.</p>
+</div>
+<figure class="phone"><img loading="lazy" src="/media/handbuch/s8.jpg" alt="Listing"><figcaption>Preview of a listing created from the model data</figcaption></figure>
+</div>
+<h3>Publishing the listing</h3>
+<p><b>General:</b> <span class="ui">📋 Copy text</span> or <span class="ui">↗ Share (WhatsApp, e-mail …)</span>.</p>
+<p><b>Ricardo, Tutti, modellbauboerse.ch:</b> the app guides you step by step: <span class="ui">1. Copy title</span>, <span class="ui">2. Copy description</span>, <span class="ui">3. Copy price</span>, <span class="ui">4. Photos to gallery</span> and open the platform. Paste each part into the matching field.</p>
+<h3>Photos to gallery</h3>
+<p><span class="ui">🖼 Photos to gallery</span> puts the selected photos, in the right order, into a folder of your choice. The first time you choose the folder once; it is best to create a new folder «RC-Hangar listing» under «Pictures». RC-Hangar remembers the choice. With each new listing the photos of the previous listing are replaced. On the listing platform simply open this folder and select all pictures.</p>
+<div class="tip"><b>Share a single photo:</b> in the photo selection, long press a picture. The location for listings and the default suggested price are set in the <a href="#einstellungen">settings</a>.</div>
+</section>
+
+<section class="chapter" id="teilen">
+<h2><span class="num">21</span>Sharing models <span class="tier pro">Pro</span></h2>
+<p>You can pass a model to a fellow pilot as a file, e.g. when selling, or transfer it to a second device. In the overview, tap <span class="ui">⇪ Export / share model</span> and choose:</p>
+<ul>
+<li><b>For sharing</b>: photos, data, components and configurations, but <b>without prices, invoices and approval</b>.</li>
+<li><b>Complete</b>: everything, e.g. for your own second device.</li>
+</ul>
+<p>A file <b>«Modelname.rchangar»</b> is created, which you send via WhatsApp, e-mail or a folder.</p>
+<h3>Importing a model</h3>
+<p>Whoever taps the file in WhatsApp, the e-mail or the downloads folder can open it directly with RC-Hangar: the model «rolls into the hangar» as a new model. Alternatively tap <span class="ui">⇩ Import</span> at the top of the hangar and choose the file. Importing is also available from Pro.</p>
+</section>
+
+<section class="chapter" id="suche">
+<h2><span class="num">22</span>Search <span class="tier free">Free</span></h2>
+<p><span class="ui">🔍 Search</span> in the hangar searches models, installed components, stock and wish list, batteries, build logs and configurations. From two letters on, the results appear grouped by section. So you find straight away which model a certain ESC is in or when battery A12 last flew.</p>
+</section>
+
+<section class="chapter" id="sicherung">
+<h2><span class="num">23</span>Local backup <span class="tier free">Free</span></h2>
+<p>As all data is on your phone, make regular backups, at the latest before changing phone or doing a factory reset.</p>
+<h3>Creating a backup</h3>
+<ol class="steps">
+<li>Open <span class="ui">⚙ Settings</span> and scroll to <b>Data backup</b>.</li>
+<li><span class="ui">⬆ Export backup</span>: all models, photos and files are packed into a ZIP file.</li>
+<li>Keep the file in a safe place, e.g. in Google Drive, by e-mail to yourself or on your PC.</li>
+</ol>
+<h3>Restoring a backup</h3>
+<p><span class="ui">⬇ Restore backup</span> and choose the ZIP file. <b>Caution:</b> all current data in the app is replaced by the backup.</p>
+<div class="note">The local backup is not encrypted. Keep the ZIP file so that only you have access; it may contain invoices and cards. The automatic Android backup is deliberately switched off for RC-Hangar.</div>
+</section>
+
+<section class="chapter" id="cloud">
+<h2><span class="num">24</span>Account and cloud backup <span class="tier master">Master</span></h2>
+<p>With Master you back up your whole hangar to the cloud, automatically every day if you like. Ideal when changing phones or if you lose it. You find the function under <span class="ui">⚙ Settings → Account &amp; cloud</span>.</p>
+<h3>Sign-in without password</h3>
+<ol class="steps">
+<li>Enter your e-mail address and tap <span class="ui">Send sign-in link</span>.</li>
+<li>Open the e-mail <b>on the same phone</b> and tap the link. RC-Hangar opens and you are signed in. Nothing arrived? Check the spam folder.</li>
+</ol>
+<p>If you are new, the account is created automatically.</p>
+<h3>Setting the backup password</h3>
+<p>Before anything goes to the cloud, you set a <b>backup password</b> (at least 8 characters, letters and digits). Each backup is then encrypted on the phone already (end-to-end, AES-256). Only unreadable data is stored in the cloud; not even we can open it.</p>
+<div class="warn"><b>Important:</b> write the backup password down somewhere safe. Without the password nobody can restore the backup, not even support. If you change the password, new backups are encrypted with the new one; old ones still open only with the old one.</div>
+<h3>Backing up</h3>
+<ul>
+<li><span class="ui">Back up now</span> uploads an encrypted backup immediately.</li>
+<li><span class="ui">Back up automatically every day</span>: RC-Hangar backs up when the app is opened if the last backup is more than 24 hours old.</li>
+<li>The <b>last 5 backups</b> are kept in the cloud. The list shows date, number of models, size and device; encrypted backups carry a 🔒.</li>
+</ul>
+<h3>Restoring on a new phone</h3>
+<ol class="steps">
+<li>Install RC-Hangar and activate Master (via <span class="ui">Restore purchases</span> with the same Google account).</li>
+<li>Under <span class="ui">Account &amp; cloud</span>, sign in with the same e-mail.</li>
+<li>Tap the desired backup, enter the backup password and <span class="ui">Decrypt and restore</span>.</li>
+</ol>
+<p>All data on the device is replaced by the backup.</p>
+<h3>Deleting the account</h3>
+<p>To delete your account and all cloud backups, write to <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Details at <a href="https://rc-hangar.ch/en/konto-loeschen.html">rc-hangar.ch/en/konto-loeschen</a>.</p>
+</section>
+
+<section class="chapter" id="einstellungen">
+<h2><span class="num">25</span>Settings and appearance</h2>
+<p>Open the settings in the hangar with <span class="ui">⚙</span>.</p>
+<h3>Language <span class="tier free">Free</span></h3>
+<p>At the very top, under <b>Sprache · Langue · Lingua · Language</b>, choose Deutsch, Français, Italiano or English. With <b>Automatic (phone language)</b> RC-Hangar follows the language of your phone. <span class="ui">Apply (app restarts)</span> activates the new language. Your data stays unchanged.</p>
+<h3>General <span class="tier free">Free</span></h3>
+<ul>
+<li><b>Currency</b>: CHF, EUR or USD. Applies to all prices in the app.</li>
+<li><b>Default suggested price</b>: which percentage of the new value the listing suggests (default 60 %).</li>
+<li><b>Location for listings</b>: e.g. «8000 Zurich».</li>
+</ul>
+<h3>Appearance <span class="tier pro">Pro</span></h3>
+<ul>
+<li><b>Mode</b>: 🌙 dark, ☀️ light or 📱 like the phone.</li>
+<li><b>Accent colour</b>: yellow, orange, red, blue, green, turquoise, violet or pink.</li>
+</ul>
+<p><span class="ui">Apply (app restarts)</span> activates the new appearance.</p>
+<h3>Further sections</h3>
+<p><b>Your plan</b> (compare and change plans), <b>Account &amp; cloud</b> (<a href="#cloud">chapter 24</a>) and <b>Data backup</b> (<a href="#sicherung">chapter 23</a>). At the very bottom is the app's version number.</p>
+</section>
+
+<section class="chapter" id="stufen">
+<h2><span class="num">26</span>Plans and subscriptions</h2>
+<p>RC-Hangar comes in three plans. Pro and Master are subscriptions via Google Play, monthly or yearly, and can be <b>tried free for 7 days</b>.</p>
+<div class="tiers">
+<div class="tcard free"><h4>Free</h4><div class="price">Free of charge</div></div>
+<div class="tcard pro"><h4>Pro</h4><div class="price">CHF 2.90 / month<br>or CHF 24.90 / year</div></div>
+<div class="tcard master"><h4>Master</h4><div class="price">CHF 5.90 / month<br>or CHF 49.90 / year</div></div>
+</div>
+<table class="t matrix">
+<tr><th>Function</th><th>Free</th><th>Pro</th><th>Master</th></tr>
+<tr><td>Models with photos and components</td><td>up to 5</td><td>unlimited</td><td>unlimited</td></tr>
+<tr><td>Transmitter backups, flybarless and FC configurations</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Pre-flight checklist and to-do list</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Batteries with cycles</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Logbook</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>QR labels</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Search, local backup</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Maintenance plan</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Build log</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Approval for large models from 25 kg</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Pilot profile: insurances, registrations, clubs</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Keep invoices as PDF or photo</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Flight statistics with export (PDF / CSV)</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Stopwatch with GPS</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Share and import models</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Sales listing</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Stock, spare parts and wish list</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Customise appearance</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Read invoices with AI</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Read IDs and cards with AI</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Sign-in with cloud backup</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Competitions</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Early access to new functions</td><td>–</td><td>–</td><td>✓</td></tr>
+</table>
+<h3>Taking out, changing, cancelling a subscription</h3>
+<ul>
+<li>In the hangar tap the plan badge or, in the settings, <b>Your plan</b>. Choose the desired price for Pro or Master and confirm in Google Play.</li>
+<li>Manage or cancel your subscription in Google Play under <b>Subscriptions</b> (in the app: <span class="ui">Manage subscription</span>). If you cancel during the free trial week, you pay nothing.</li>
+<li>New phone or app reinstalled? <span class="ui">Restore purchases</span> reactivates your subscription with the same Google account.</li>
+<li>If a subscription ends, all data is kept. The functions of the higher plan are locked until you subscribe again.</li>
+</ul>
+</section>
+
+<section class="chapter" id="faq">
+<h2><span class="num">27</span>Data protection, tips and help</h2>
+<h3>Data protection in brief</h3>
+<ul>
+<li>Your data is on your phone. There is no advertising and no tracking.</li>
+<li>Only these go over the internet: invoices and cards you have read by the AI (Master), catalogue entries you add (manufacturer and type only) and the encrypted cloud backups (Master).</li>
+<li>For photos RC-Hangar does not need access to your whole gallery. You choose pictures with the Android picker.</li>
+<li>The full privacy policy is at <a href="https://rc-hangar.ch/en/datenschutz.html">rc-hangar.ch/en/datenschutz</a>.</li>
+</ul>
+<h3>Frequently asked questions</h3>
+<dl class="faq">
+<dt>I'm changing phones. How do I take my data with me?</dt>
+<dd>With Master via the cloud backup (<a href="#cloud">chapter 24</a>). Otherwise export a local backup in the settings, save the ZIP file e.g. to Google Drive and restore it on the new phone (<a href="#sicherung">chapter 23</a>).</dd>
+<dt>I've forgotten my backup password.</dt>
+<dd>Encrypted cloud backups cannot be opened without the password, not even by us. As long as the data is still on your phone, set a new password and make a new backup straight away.</dd>
+<dt>The sign-in link doesn't arrive.</dt>
+<dd>Check the spam folder and the spelling of the e-mail address. Request a new link via <span class="ui">Other e-mail or new link</span>. Open the link on the phone where RC-Hangar is installed.</dd>
+<dt>Why doesn't my model have the «Approval» tab?</dt>
+<dd>It only appears if the model weighs 25,000 g or more. Enter the weight via <span class="ui">✎ Edit</span>.</dd>
+<dt>The labels print out of place.</dt>
+<dd>In the print dialogue choose «Actual size» or «100 %» and make a test print with frame. If your sheet doesn't match any template, use <span class="ui">Custom format …</span> with the dimensions from the packaging.</dd>
+<dt>Is a battery cycle counted automatically?</dt>
+<dd>Yes, each time you choose the battery for a flight. You enter earlier cycles in the battery under <b>Previous cycles</b>.</dd>
+<dt>Can I use RC-Hangar on an iPhone?</dt>
+<dd>At the moment RC-Hangar is available for Android. An iPhone version is planned.</dd>
+</dl>
+<h3>Contact</h3>
+<div class="contact">
+<p><b>Modellflug Kompetenzcenter Schweiz GmbH</b><br>Wysshüslistrasse 11, 6207 Nottwil, Switzerland<br>E-mail: <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a><br>Web: <a href="https://rc-hangar.ch/en/">rc-hangar.ch</a></p>
+<p>Questions, bugs or ideas for new functions? Write to us, we appreciate any feedback.</p>
+</div>
+</section>
+
+<p class="totop"><a href="#">↑ Back to top</a></p>
+</main>
+<footer><div class="bar"><span>© 2026 Modellflug Kompetenzcenter Schweiz GmbH</span><span><a href="/en/datenschutz.html">Privacy</a><a href="/en/konto-loeschen.html">Delete account</a><a href="/en/impressum.html">Legal notice</a></span></div></footer>
+</body>
+</html>

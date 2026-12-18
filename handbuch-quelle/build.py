@@ -38,7 +38,7 @@ T = {
                stand='For RC-Hangar version {v} · Updated {d}', dl='⬇ Download the user guide as PDF', top='↑ Back to top',
                pdf_title='RC-Hangar User guide', date='December 2026', lang='en'),
 }
-VERSION = '1.7'
+VERSION = '1.8'
 COMPANY = 'Modellflug Kompetenzcenter Schweiz GmbH · rc-hangar.ch'
 
 
@@ -52,6 +52,16 @@ def crops(tmp):
         w = c.copy(); w.thumbnail((420, 1000)); w.save(os.path.join(ROOT, 'media', 'handbuch', f's{i}.jpg'), quality=82)
     with open(os.path.join(ROOT, 'logo.svg'), 'rb') as f, open(os.path.join(tmp, 'img', 'logo.svg'), 'wb') as g:
         g.write(f.read())
+
+
+REF_WORD = {'de': 'Kapitel', 'fr': 'chapitre', 'it': 'capitolo', 'en': 'chapter'}
+
+
+def number_refs(lang, content):
+    """Querverweise <a href="#id">Kapitel</a> mit der Kapitelnummer versehen."""
+    num = {c: n for c, n, _ in chapters(content)}
+    w = REF_WORD[lang]
+    return re.sub(r'<a href="#([a-z]+)">' + w + r'( \d+)?</a>', lambda m: f'<a href="#{m.group(1)}">{w} {num[m.group(1)]}</a>', content)
 
 
 def chapters(content):
@@ -144,6 +154,6 @@ if __name__ == '__main__':
     with tempfile.TemporaryDirectory() as tmp:
         crops(tmp)
         for lang in langs:
-            content = open(os.path.join(SRC, f'{lang}.html'), encoding='utf-8').read()
+            content = number_refs(lang, open(os.path.join(SRC, f'{lang}.html'), encoding='utf-8').read())
             build_pdf(lang, content, tmp)
             build_web(lang, content)
