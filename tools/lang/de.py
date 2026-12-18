@@ -4,7 +4,7 @@ STAND = "14. Dezember 2026"
 
 NAV = {"index.html": "Start", "handbuch.html": "Handbuch", "datenschutz.html": "Datenschutz", "konto-loeschen.html": "Konto löschen", "impressum.html": "Impressum"}
 
-UI = {'sprache': 'Sprache', 'hero': 'Dein digitaler Hangar für RC-Flugzeuge und Helikopter. Modelle, Komponenten, Sender-Backups, Flugbuch und Wartung an einem Ort.', 'badge': 'Bald im Google Play Store', 'zum_handbuch': 'Zum Benutzerhandbuch', 'pdf': 'PDF herunterladen', 'video': 'RC-Hangar im Video', 'einblicke': 'Einblicke in die App', 'screenshot': 'Screenshot RC-Hangar', '404': 'Diese Seite gibt es leider nicht.'}
+UI = {'sprache': 'Sprache', 'hero': 'Dein digitaler Hangar für RC-Flugzeuge und Helikopter. Modelle, Komponenten, Sender-Backups, Flugbuch und Wartung an einem Ort.', 'badge': 'Jetzt im Google Play Store', 'zum_handbuch': 'Zum Benutzerhandbuch', 'pdf': 'PDF herunterladen', 'video': 'RC-Hangar im Video', 'einblicke': 'Einblicke in die App', 'screenshot': 'Screenshot RC-Hangar', '404': 'Diese Seite gibt es leider nicht.'}
 
 CARDS = [
     ('Modelle &amp; Komponenten', 'Motor, Servos, Regler, Akkus und Empfänger mit Kaufdatum und Preis erfassen. Fotos und Rechnungen direkt beim Modell.'),
