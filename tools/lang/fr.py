@@ -13,7 +13,6 @@ UI = {
     "video": "RC-Hangar en vidéo",
     "einblicke": "Aperçu de l’application",
     "screenshot": "Capture d’écran RC-Hangar",
-    "nur_de": '<p class="small" style="color:var(--muted)">Les captures d’écran et la vidéo montrent la version allemande de l’application.</p>',
     "404": "Cette page n’existe pas.",
 }
 
@@ -29,7 +28,7 @@ CARDS = [
     ('To-dos &amp; compendium FSAM', 'Travaux en suspens par modèle et en vue d’ensemble. Le Safety Kompendium de la FSAM est intégré à l’application.'),
 ]
 
-SHOTS = ["Hangar", "Modèle", "Composants", "Carnet de vol", "Facture IA", "Profil pilote", "Étiquette QR", "Annonce"]
+SHOTS = ['Hangar', 'Composants', 'Carnet de vol', 'Facture IA', 'Liste de to-dos', 'Profil pilote', 'Annonce de vente', 'Cloud et synchronisation', 'Étiquette QR']
 
 META = {
     "index.html": ("RC-Hangar – L’application pour vos modèles RC", "RC-Hangar gère vos avions et hélicoptères RC : composants, sauvegardes de radiocommande, carnet de vol, entretien et plus encore."),

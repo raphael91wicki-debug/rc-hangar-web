@@ -81,7 +81,7 @@ d.addEventListener('click',()=>d.close());})();
 def index_body(L, lang):
     cards = "\n".join(f'<div class="card"><h3>{h}</h3><p>{p}</p></div>' for h, p in L.CARDS)
     shots = "\n".join(
-        f'<a class="shot" href="/media/screenshot-{i}-gross.jpg"><img src="/media/screenshot-{i}.jpg" width="540" height="960" loading="lazy" alt="{L.UI["screenshot"]}: {c}"></a>'
+        f'<a class="shot" href="/media/screenshots/{lang}/screenshot-{i}-gross.jpg"><img src="/media/screenshots/{lang}/screenshot-{i}.jpg" width="540" height="960" loading="lazy" alt="{L.UI["screenshot"]}: {c}"></a>'
         for i, c in enumerate(L.SHOTS, 1))
     U = L.UI
     return f'''

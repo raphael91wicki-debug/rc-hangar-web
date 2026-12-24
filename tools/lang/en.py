@@ -13,7 +13,6 @@ UI = {
     "video": "RC-Hangar on video",
     "einblicke": "Inside the app",
     "screenshot": "RC-Hangar screenshot",
-    "nur_de": '<p class="small" style="color:var(--muted)">Screenshots and video show the German version of the app.</p>',
     "404": "This page does not exist.",
 }
 
@@ -29,7 +28,7 @@ CARDS = [
     ('To-dos &amp; SMV compendium', 'Open tasks per model and as an overview of all models. The SMV Safety Kompendium is built into the app.'),
 ]
 
-SHOTS = ["Hangar", "Model", "Components", "Flight log", "AI invoice", "Pilot profile", "QR label", "Listing"]
+SHOTS = ['Hangar', 'Components', 'Flight log', 'AI invoice', 'To-do list', 'Pilot profile', 'Sales listing', 'Cloud and device sync', 'QR label']
 
 META = {
     "index.html": ("RC-Hangar – The app for your RC models", "RC-Hangar manages your RC airplanes and helicopters: components, transmitter backups, flight log, maintenance and more."),
