@@ -38,7 +38,7 @@ T = {
                stand='For RC-Hangar version {v} · Updated {d}', dl='⬇ Download the user guide as PDF', top='↑ Back to top',
                pdf_title='RC-Hangar User guide', date='December 2026', lang='en'),
 }
-VERSION = '1.8'
+VERSION = '1.9'
 COMPANY = 'Modellflug Kompetenzcenter Schweiz GmbH · rc-hangar.ch'
 
 

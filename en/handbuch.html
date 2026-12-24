@@ -14,13 +14,13 @@
 <main class="doc hb">
 
 <h1>User guide</h1>
-<p class="stand">For RC-Hangar version 1.8 · Updated December 2026</p>
+<p class="stand">For RC-Hangar version 1.9 · Updated December 2026</p>
 <p><a class="dl" href="/media/RC-Hangar-Handbuch-en.pdf" download>⬇ Download the user guide as PDF</a></p>
 <div class="hbtoc" role="navigation" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#willkommen">Welcome to RC-Hangar</a></li><li><a href="#start">Getting started</a></li><li><a href="#hangar">The hangar</a></li><li><a href="#modelle">Recording and managing models</a></li><li><a href="#komponenten">Components</a></li><li><a href="#konfig">Transmitter backups and configurations</a></li><li><a href="#rechnungen">Invoices and AI invoice reading</a></li><li><a href="#logbuch">Logbook and statistics</a></li><li><a href="#stoppuhr">Stopwatch with GPS</a></li><li><a href="#checkliste">Pre-flight checklist</a></li><li><a href="#todo">To-do list</a></li><li><a href="#wartung">Maintenance plan</a></li><li><a href="#akkus">Batteries</a></li><li><a href="#lager">Stock and wish list</a></li><li><a href="#bau">Build log</a></li><li><a href="#zulassung">Approval for large models from 25 kg</a></li><li><a href="#wettbewerbe">Competitions</a></li><li><a href="#pilot">Pilot profile</a></li><li><a href="#qr">QR labels</a></li><li><a href="#inserat">Sales listing</a></li><li><a href="#teilen">Sharing models</a></li><li><a href="#suche">Search</a></li><li><a href="#sicherung">Local backup</a></li><li><a href="#cloud">Account and cloud backup</a></li><li><a href="#einstellungen">Settings and appearance</a></li><li><a href="#stufen">Plans and subscriptions</a></li><li><a href="#faq">Data protection, tips and help</a></li></ol></div>
 <section class="chapter" id="willkommen">
 <h2><span class="num">1</span>Welcome to RC-Hangar</h2>
 <p class="lead">RC-Hangar is your digital hangar for RC planes, helicopters, gliders and multicopters. The app records everything about your models: photos, installed components with purchase date and price, transmitter backups and flybarless setups, flights, maintenance, batteries, invoices and much more.</p>
-<p>This manual describes all functions of the app in version 1.8. The chapters follow everyday use: first set up the hangar, then record models, fly, maintain them and perhaps one day sell them.</p>
+<p>This manual describes all functions of the app in version 1.9. The chapters follow everyday use: first set up the hangar, then record models, fly, maintain them and perhaps one day sell them.</p>
 <div class="grid2">
 <div class="info"><h4>Your data stays yours</h4><p>All models, photos and files are stored locally on your phone. For most functions you need neither internet nor an account. Only the AI reading of invoices and cards, the shared manufacturer catalogue and the optional cloud backup go over the internet.</p></div>
 <div class="info"><h4>Three plans</h4><p><b>Free</b> costs nothing and is enough for up to 5 models. <b>Pro</b> and <b>Master</b> are subscriptions with many more functions and can be tried free for 7 days. The overview is in <a href="#stufen">chapter 26</a>.</p></div>
@@ -441,6 +441,7 @@
 <li>Enter your e-mail address and tap <span class="ui">Send sign-in link</span>.</li>
 <li>Open the e-mail <b>on the same phone</b> and tap the link. RC-Hangar opens and you are signed in. Nothing arrived? Check the spam folder.</li>
 </ol>
+<p>Quicker: <span class="ui">Sign in with Google</span>, choose your Google account, done. On the iPhone there is also <span class="ui">Sign in with Apple</span>.</p>
 <p>If you are new, the account is created automatically.</p>
 <h3>Setting the backup password</h3>
 <p>Before anything goes to the cloud, you set a <b>backup password</b> (at least 8 characters, letters and digits). Each backup is then encrypted on the phone already (end-to-end, AES-256). Only unreadable data is stored in the cloud; not even we can open it.</p>
@@ -451,15 +452,25 @@
 <li><span class="ui">Back up automatically every day</span>: RC-Hangar backs up when the app is opened if the last backup is more than 24 hours old.</li>
 <li>The <b>last 5 backups</b> are kept in the cloud. The list shows date, number of models, size and device; encrypted backups carry a 🔒.</li>
 </ul>
+<h3>Syncing several devices</h3>
+<p>If you use RC-Hangar on several phones or tablets, <b>device sync</b> keeps them up to date with each other.</p>
+<ol class="steps">
+<li>On all devices, sign in with the same account and set <b>the same backup password</b>.</li>
+<li>Under <b>Device sync</b>, switch on <span class="ui">Sync devices automatically</span>.</li>
+</ol>
+<p>Changes are uploaded encrypted after one minute, and the other devices take them over the next time they are opened. <span class="ui">Sync now</span> starts a sync by hand; the last sync is shown below it.</p>
+<div class="note"><b>Changed on both devices?</b> If something was changed on two devices since the last sync, RC-Hangar asks which version applies: <span class="ui">This device</span> or <span class="ui">Other device</span>. The other version is replaced. So it is best to sync before you continue on another device. Language, appearance and app lock are set on each device separately.</div>
 <h3>Restoring on a new phone</h3>
 <ol class="steps">
 <li>Install RC-Hangar and activate Master (via <span class="ui">Restore purchases</span> with the same Google account).</li>
-<li>Under <span class="ui">Account &amp; cloud</span>, sign in with the same e-mail.</li>
+<li>Under <span class="ui">Account &amp; cloud</span>, sign in the same way as before (same e-mail, Google or Apple).</li>
 <li>Tap the desired backup, enter the backup password and <span class="ui">Decrypt and restore</span>.</li>
 </ol>
 <p>All data on the device is replaced by the backup.</p>
 <h3>Deleting the account</h3>
-<p>To delete your account and all cloud backups, write to <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Details at <a href="https://rc-hangar.ch/en/konto-loeschen.html">rc-hangar.ch/en/konto-loeschen</a>.</p>
+<p>Once signed in, you find <span class="ui">Delete account</span> at the very bottom of <span class="ui">Account &amp; cloud</span>. After confirming, your login and all cloud backups are deleted immediately and permanently. The data on your phone is kept.</p>
+<div class="warn"><b>Cancel the subscription separately:</b> deleting the account does not cancel a running subscription. Do that in Google Play under <b>Subscriptions</b>.</div>
+<p>Without the app you can also write to <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Details at <a href="https://rc-hangar.ch/en/konto-loeschen.html">rc-hangar.ch/en/konto-loeschen</a>.</p>
 </section>
 
 <section class="chapter" id="einstellungen">
@@ -473,6 +484,8 @@
 <li><b>Default suggested price</b>: which percentage of the new value the listing suggests (default 60 %).</li>
 <li><b>Location for listings</b>: e.g. «8000 Zurich».</li>
 </ul>
+<h3>Security: app lock <span class="tier free">Free</span></h3>
+<p>With <span class="ui">App lock</span>, RC-Hangar only opens with your fingerprint, face or the phone's screen lock (PIN, pattern). The lock applies at start-up and after one minute in the background. To switch it on or off you confirm once with fingerprint or PIN. The section only appears if a screen lock is set up on the phone.</p>
 <h3>Appearance <span class="tier pro">Pro</span></h3>
 <ul>
 <li><b>Mode</b>: 🌙 dark, ☀️ light or 📱 like the phone.</li>
@@ -499,7 +512,7 @@
 <tr><td>Batteries with cycles</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>Logbook</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>QR labels</td><td>✓</td><td>✓</td><td>✓</td></tr>
-<tr><td>Search, local backup</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Search, local backup, app lock</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>Maintenance plan</td><td>–</td><td>✓</td><td>✓</td></tr>
 <tr><td>Build log</td><td>–</td><td>✓</td><td>✓</td></tr>
 <tr><td>Approval for large models from 25 kg</td><td>–</td><td>✓</td><td>✓</td></tr>
@@ -513,13 +526,14 @@
 <tr><td>Customise appearance</td><td>–</td><td>✓</td><td>✓</td></tr>
 <tr><td>Read invoices with AI</td><td>–</td><td>–</td><td>✓</td></tr>
 <tr><td>Read IDs and cards with AI</td><td>–</td><td>–</td><td>✓</td></tr>
-<tr><td>Sign-in with cloud backup</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Sign-in with cloud backup and device sync</td><td>–</td><td>–</td><td>✓</td></tr>
 <tr><td>Competitions</td><td>–</td><td>–</td><td>✓</td></tr>
 <tr><td>Early access to new functions</td><td>–</td><td>–</td><td>✓</td></tr>
 </table>
 <h3>Taking out, changing, cancelling a subscription</h3>
 <ul>
 <li>In the hangar tap the plan badge or, in the settings, <b>Your plan</b>. Choose the desired price for Pro or Master and confirm in Google Play.</li>
+<li><b>Switching between Pro and Master:</b> the new subscription replaces the old one immediately, two subscriptions never run in parallel. Google Play credits the remaining paid time.</li>
 <li>Manage or cancel your subscription in Google Play under <b>Subscriptions</b> (in the app: <span class="ui">Manage subscription</span>). If you cancel during the free trial week, you pay nothing.</li>
 <li>New phone or app reinstalled? <span class="ui">Restore purchases</span> reactivates your subscription with the same Google account.</li>
 <li>If a subscription ends, all data is kept. The functions of the higher plan are locked until you subscribe again.</li>
@@ -549,6 +563,10 @@
 <dd>In the print dialogue choose «Actual size» or «100 %» and make a test print with frame. If your sheet doesn't match any template, use <span class="ui">Custom format …</span> with the dimensions from the packaging.</dd>
 <dt>Is a battery cycle counted automatically?</dt>
 <dd>Yes, each time you choose the battery for a flight. You enter earlier cycles in the battery under <b>Previous cycles</b>.</dd>
+<dt>Can I use RC-Hangar on a phone and a tablet at the same time?</dt>
+<dd>Yes, with Master and device sync (<a href="#cloud">chapter 24</a>). All devices need the same account and the same backup password.</dd>
+<dt>The subscriptions are not shown.</dt>
+<dd>If the offers are missing, RC-Hangar shows the reason and offers <span class="ui">Try again</span>. Usually the internet connection is missing or Google Play is not responding at the moment.</dd>
 <dt>Can I use RC-Hangar on an iPhone?</dt>
 <dd>At the moment RC-Hangar is available for Android. An iPhone version is planned.</dd>
 </dl>
