@@ -1,14 +1,14 @@
 <section class="chapter" id="willkommen">
 <h2><span class="num">1</span>Benvenuto in RC-Hangar</h2>
 <p class="lead">RC-Hangar è il tuo hangar digitale per aerei, elicotteri, alianti e multicotteri RC. L'app registra tutto ciò che riguarda i tuoi modelli: foto, componenti montati con data e prezzo d'acquisto, backup del radiocomando e configurazioni flybarless, voli, manutenzione, batterie, fatture e molto altro.</p>
-<p>Questo manuale descrive tutte le funzioni dell'app nella versione 1.8. I capitoli seguono l'uso quotidiano: prima allestire l'hangar, poi registrare i modelli, volare, fare manutenzione e magari un giorno vendere.</p>
+<p>Questo manuale descrive tutte le funzioni dell'app nella versione 1.9. I capitoli seguono l'uso quotidiano: prima allestire l'hangar, poi registrare i modelli, volare, fare manutenzione e magari un giorno vendere.</p>
 <div class="grid2">
 <div class="info"><h4>I tuoi dati restano tuoi</h4><p>Tutti i modelli, le foto e i file vengono salvati localmente sul tuo telefono. Per la maggior parte delle funzioni non ti servono né Internet né un account. Solo la lettura IA di fatture e tessere, il catalogo comune dei produttori e il backup cloud facoltativo passano da Internet.</p></div>
 <div class="info"><h4>Tre livelli</h4><p><b>Free</b> è gratuito e basta per un massimo di 5 modelli. <b>Pro</b> e <b>Master</b> sono abbonamenti con molte funzioni in più e si possono provare gratis per 7 giorni. La panoramica è nel <a href="#stufen">capitolo</a>.</p></div>
 </div>
 <h3>Come leggere questo manuale</h3>
 <p>Accanto a ogni titolo è indicato il livello a partire dal quale una funzione è inclusa: <span class="tier free">Free</span> <span class="tier pro">Pro</span> <span class="tier master">Master</span>. Se una funzione non è inclusa nel tuo livello, l'app mostra al suo posto un lucchetto 🔒 e indica con quale livello la sblocchi.</p>
-<div class="tip"><b>Suggerimento:</b> i pulsanti e le scritte dell'app sono <span class="ui">evidenziati così</span> nel testo. Le schermate mostrano l'app in tedesco; in italiano le schermate sono identiche con i testi tradotti.</div>
+<div class="tip"><b>Suggerimento:</b> i pulsanti e le scritte dell'app sono <span class="ui">evidenziati così</span> nel testo.</div>
 </section>
 
 <section class="chapter" id="start">
@@ -82,7 +82,7 @@
 <h3>Foto</h3>
 <p>In alto nel modello c'è la galleria fotografica. <span class="ui">＋ Aggiungi foto</span> apre la fotocamera o la galleria (anche più immagini alla volta). Scorri lateralmente tra le immagini, tocca per ingrandire. Una <b>pressione lunga</b> su una foto offre <span class="ui">Come immagine di copertina</span> ed <span class="ui">Elimina</span>.</p>
 </div>
-<figure class="phone"><img src="img/s2.jpg" alt="Modello in dettaglio"><figcaption>Vista del modello con galleria, stato, schede e valore totale</figcaption></figure>
+<figure class="phone"><img src="img/s2.jpg" alt="Modello in dettaglio"><figcaption>Vista del modello con galleria, stato e schede</figcaption></figure>
 </div>
 <h3>Le schede di un modello</h3>
 <table class="t"><tr><th>Scheda</th><th>Contenuto</th><th>Livello</th></tr>
@@ -229,6 +229,8 @@
 
 <section class="chapter" id="todo">
 <h2><span class="num">11</span>Lista To-do <span class="tier free">Free</span></h2>
+<div class="withfig">
+<div>
 <p>Cosa resta da fare sul modello? Nella scheda <b>To-do</b> di ogni modello annoti i lavori in sospeso, es. «sostituire servo alettone» o «rifare il baricentro». Il numero nella scheda indica quanti punti sono ancora aperti.</p>
 <ul>
 <li>Inserisci in alto un <b>nuovo punto</b> e aggiungilo con <span class="ui">＋</span>.</li>
@@ -238,6 +240,9 @@
 </ul>
 <h3>Panoramica di tutti i modelli</h3>
 <p><span class="ui">☑ To-do</span> nell'hangar mostra tutti i punti aperti, raggruppati per modello. Toccando un punto lo spunti direttamente, il nome del modello apre la lista completa del modello.</p>
+</div>
+<figure class="phone"><img src="img/s9.jpg" alt="I to-do aperti di tutti i modelli a colpo d'occhio"><figcaption>I to-do aperti di tutti i modelli a colpo d'occhio</figcaption></figure>
+</div>
 </section>
 
 <section class="chapter" id="wartung">
@@ -422,6 +427,7 @@
 <li>Inserisci l'indirizzo e-mail e tocca <span class="ui">Invia link di accesso</span>.</li>
 <li>Apri l'e-mail <b>sullo stesso telefono</b> e tocca il link. RC-Hangar si apre e sei connesso. Non arriva nulla? Guarda nella cartella spam.</li>
 </ol>
+<p>Più veloce: <span class="ui">Accedi con Google</span>, scegli il tuo account Google e il gioco è fatto. Su iPhone c'è anche <span class="ui">Accedi con Apple</span>.</p>
 <p>Se sei nuovo, l'account viene creato automaticamente.</p>
 <h3>Impostare la password di backup</h3>
 <p>Prima che qualcosa vada nel cloud, imposti una <b>password di backup</b> (almeno 8 caratteri, lettere e numeri). Ogni backup viene così crittografato già sul telefono (end-to-end, AES-256). Nel cloud ci sono solo dati illeggibili; nemmeno noi possiamo aprirli.</p>
@@ -432,15 +438,30 @@
 <li><span class="ui">Backup automatico giornaliero</span>: RC-Hangar salva all'apertura dell'app se l'ultimo backup ha più di 24 ore.</li>
 <li>Nel cloud restano gli <b>ultimi 5 backup</b>. L'elenco mostra data, numero di modelli, dimensione e apparecchio; i backup crittografati hanno un 🔒.</li>
 </ul>
+<div class="withfig">
+<div>
+<h3>Sincronizzare più dispositivi</h3>
+<p>Se usi RC-Hangar su più telefoni o tablet, la <b>sincronizzazione dispositivi</b> li mantiene allo stesso stato.</p>
+<ol class="steps">
+<li>Su tutti i dispositivi accedi con lo stesso account e imposta <b>la stessa password di backup</b>.</li>
+<li>In <b>Sincronizzazione dispositivi</b> attiva <span class="ui">Sincronizza automaticamente i dispositivi</span>.</li>
+</ol>
+<p>Le modifiche vengono caricate crittografate dopo un minuto, gli altri dispositivi le riprendono alla prossima apertura. Con <span class="ui">Sincronizza ora</span> avvii la sincronizzazione a mano; sotto è indicata l'ultima sincronizzazione.</p>
+<div class="note"><b>Modificato su entrambi i dispositivi?</b> Se dall'ultima sincronizzazione è stato modificato qualcosa su due dispositivi, RC-Hangar chiede quale stato vale: <span class="ui">Questo dispositivo</span> o <span class="ui">L'altro dispositivo</span>. L'altro stato viene sostituito. Conviene quindi sincronizzare prima di continuare su un altro dispositivo. Lingua, aspetto e blocco app si impostano su ogni dispositivo separatamente.</div>
+</div>
+<figure class="phone"><img src="img/s10.jpg" alt="Account, crittografia e sincronizzazione dispositivi"><figcaption>Account, crittografia e sincronizzazione dispositivi</figcaption></figure>
+</div>
 <h3>Ripristinare su un nuovo telefono</h3>
 <ol class="steps">
 <li>Installa RC-Hangar e attiva Master (con <span class="ui">Ripristina acquisti</span> e lo stesso account Google).</li>
-<li>In <span class="ui">Account e cloud</span> accedi con la stessa e-mail.</li>
+<li>In <span class="ui">Account e cloud</span> accedi come prima (stessa e-mail, Google o Apple).</li>
 <li>Tocca il backup desiderato, inserisci la password di backup e <span class="ui">Decrittografa e ripristina</span>.</li>
 </ol>
 <p>Tutti i dati sull'apparecchio vengono sostituiti dal backup.</p>
 <h3>Eliminare l'account</h3>
-<p>Per eliminare il tuo account e tutti i backup cloud, scrivi a <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Dettagli su <a href="https://rc-hangar.ch/it/konto-loeschen.html">rc-hangar.ch/it/konto-loeschen</a>.</p>
+<p>Dopo l'accesso trovi <span class="ui">Elimina account</span> in fondo a <span class="ui">Account e cloud</span>. Dopo la conferma il tuo login e tutti i backup cloud vengono eliminati subito e definitivamente. I dati sul telefono restano.</p>
+<div class="warn"><b>Disdire l'abbonamento a parte:</b> eliminare l'account non disdice un abbonamento in corso. Lo fai in Google Play alla voce <b>Abbonamenti</b>.</div>
+<p>Senza l'app è possibile anche via e-mail a <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Dettagli su <a href="https://rc-hangar.ch/it/konto-loeschen.html">rc-hangar.ch/it/konto-loeschen</a>.</p>
 </section>
 
 <section class="chapter" id="einstellungen">
@@ -454,6 +475,8 @@
 <li><b>Prezzo suggerito predefinito</b>: quale percentuale del valore a nuovo propone l'annuncio (predefinito 60 %).</li>
 <li><b>Luogo per gli annunci</b>: es. «6900 Lugano».</li>
 </ul>
+<h3>Sicurezza: blocco app <span class="tier free">Free</span></h3>
+<p>Con <span class="ui">Blocco app</span> RC-Hangar si apre solo con impronta digitale, volto o il blocco schermo del telefono (PIN, sequenza). Il blocco scatta all'avvio e dopo un minuto in background. Per attivarlo o disattivarlo confermi una volta con impronta o PIN. La sezione compare solo se sul telefono è impostato un blocco schermo.</p>
 <h3>Aspetto <span class="tier pro">Pro</span></h3>
 <ul>
 <li><b>Modalità</b>: 🌙 scuro, ☀️ chiaro o 📱 come il telefono.</li>
@@ -480,7 +503,7 @@
 <tr><td>Batterie con cicli</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>Libretto di volo</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>Etichette QR</td><td>✓</td><td>✓</td><td>✓</td></tr>
-<tr><td>Ricerca, backup locale</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Ricerca, backup locale, blocco app</td><td>✓</td><td>✓</td><td>✓</td></tr>
 <tr><td>Piano di manutenzione</td><td>–</td><td>✓</td><td>✓</td></tr>
 <tr><td>Diario di costruzione</td><td>–</td><td>✓</td><td>✓</td></tr>
 <tr><td>Omologazione dei grandi modelli da 25 kg</td><td>–</td><td>✓</td><td>✓</td></tr>
@@ -494,13 +517,14 @@
 <tr><td>Personalizzare l'aspetto</td><td>–</td><td>✓</td><td>✓</td></tr>
 <tr><td>Leggere le fatture con l'IA</td><td>–</td><td>–</td><td>✓</td></tr>
 <tr><td>Leggere tessere e carte con l'IA</td><td>–</td><td>–</td><td>✓</td></tr>
-<tr><td>Accesso con backup cloud</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Accesso con backup cloud e sincronizzazione dispositivi</td><td>–</td><td>–</td><td>✓</td></tr>
 <tr><td>Gare</td><td>–</td><td>–</td><td>✓</td></tr>
 <tr><td>Accesso anticipato alle nuove funzioni</td><td>–</td><td>–</td><td>✓</td></tr>
 </table>
 <h3>Sottoscrivere, cambiare, disdire un abbonamento</h3>
 <ul>
 <li>Nell'hangar tocca il distintivo del livello o, nelle impostazioni, <b>Il tuo livello</b>. Scegli il prezzo desiderato per Pro o Master e conferma in Google Play.</li>
+<li><b>Passare da Pro a Master o viceversa:</b> il nuovo abbonamento sostituisce subito quello precedente, non ci sono mai due abbonamenti in parallelo. Google Play tiene conto del tempo già pagato.</li>
 <li>Gestisci o disdici l'abbonamento in Google Play alla voce <b>Abbonamenti</b> (nell'app: <span class="ui">Gestisci abbonamento</span>). Se disdici durante la settimana di prova gratuita, non paghi nulla.</li>
 <li>Nuovo telefono o app reinstallata? <span class="ui">Ripristina acquisti</span> riattiva il tuo abbonamento con lo stesso account Google.</li>
 <li>Se un abbonamento scade, tutti i dati restano. Le funzioni del livello superiore vengono bloccate finché non ti abboni di nuovo.</li>
@@ -530,6 +554,10 @@
 <dd>Nella finestra di stampa scegli «Dimensioni effettive» o «100 %» e fai una stampa di prova con cornice. Se il foglio non corrisponde a nessun modello, usa <span class="ui">Formato personalizzato …</span> con le misure indicate sulla confezione.</dd>
 <dt>Un ciclo della batteria viene contato automaticamente?</dt>
 <dd>Sì, ogni volta che scegli la batteria in un volo. I cicli precedenti li inserisci nella batteria in <b>Cicli precedenti</b>.</dd>
+<dt>Posso usare RC-Hangar su telefono e tablet contemporaneamente?</dt>
+<dd>Sì, con Master e la sincronizzazione dispositivi (<a href="#cloud">capitolo</a>). Tutti i dispositivi devono avere lo stesso account e la stessa password di backup.</dd>
+<dt>Gli abbonamenti non vengono visualizzati.</dt>
+<dd>Se le offerte mancano, RC-Hangar ne indica il motivo e propone <span class="ui">Riprova</span>. Di solito manca la connessione Internet o Google Play al momento non risponde.</dd>
 <dt>Posso usare RC-Hangar su iPhone?</dt>
 <dd>Al momento RC-Hangar è disponibile per Android. Una versione per iPhone è prevista.</dd>
 </dl>
