@@ -18,7 +18,7 @@ CARDS = [
     ('To-dos &amp; SMV-Kompendium', 'Offene Arbeiten pro Modell und als Übersicht über alle Modelle. Das Safety Kompendium des SMV ist direkt in der App.'),
 ]
 
-SHOTS = ['Hangar', 'Modell', 'Komponenten', 'Flug-Logbuch', 'KI-Rechnung', 'Pilotenprofil', 'QR-Etikette', 'Inserat']
+SHOTS = ['Hangar', 'Komponenten', 'Flug-Logbuch', 'KI-Rechnung', 'To-do-Liste', 'Pilotenprofil', 'Verkaufsinserat', 'Cloud und Geräte-Abgleich', 'QR-Etikette']
 
 META = {
     'index.html': ('RC-Hangar – Die App für deine RC-Modelle', 'RC-Hangar verwaltet deine RC-Flugzeuge und Helikopter: Komponenten, Sender-Backups, Flugbuch, Wartung und mehr.'),
