@@ -19,7 +19,7 @@
 <main class="doc">
 
 <h1>Informativa sulla privacy</h1>
-<p class="stand">Versione del 14 dicembre 2026</p>
+<p class="stand">Versione del 24 dicembre 2026</p>
 <p class="small">Traduzione della versione tedesca. In caso di divergenze fa fede la <a href="/datenschutz.html">versione tedesca</a>.</p>
 <p>La presente informativa si applica all’app <strong>RC-Hangar</strong> (Android, nome del pacchetto ch.rchangar.app) e al sito rc-hangar.ch. Si basa sulla legge svizzera sulla protezione dei dati (LPD) e, se applicabile, sul regolamento generale sulla protezione dei dati dell’UE (GDPR).</p>
 
@@ -33,11 +33,12 @@
 
 <h2>3. Quali dati trattiamo</h2>
 <h3>3.1 Account utente (accesso)</h3>
-<p>Per le funzioni online puoi accedere con il tuo indirizzo e-mail. A tal fine ricevi un link di accesso via e-mail. Salviamo il tuo indirizzo e-mail, un ID utente e la data di registrazione e dell’ultimo accesso. Scopo: fornire l’account e le funzioni online.</p>
-<h3>3.2 Backup nel cloud</h3>
-<p>Se usi il backup nel cloud, un file di backup dei dati dell’app (incluse foto e file) viene salvato nel tuo spazio di archiviazione personale e protetto. Solo tu vi hai accesso con il tuo account. Vengono conservati gli ultimi cinque backup; quelli più vecchi vengono eliminati automaticamente.</p>
-<h3>3.3 Riconoscimento fatture (scansione IA)</h3>
-<p>Quando scansioni una fattura, l’immagine o il file PDF viene trasmesso in forma cifrata al nostro server e da lì al servizio di IA Claude di Anthropic PBC (USA) per l’analisi automatica. Vengono estratti articoli, prezzi, venditore e data. Non conserviamo la fattura in modo permanente; il risultato viene restituito solo alla tua app. Le fatture possono contenere nomi e indirizzi. Usa questa funzione solo se sei d’accordo.</p>
+<p>Per le funzioni online puoi accedere con il tuo indirizzo e-mail (link di accesso via e-mail) o con il tuo account Google, su iPhone e iPad anche con Apple. Salviamo il tuo indirizzo e-mail, un ID utente e la data di registrazione e dell’ultimo accesso. Con l’accesso tramite Google o Apple riceviamo inoltre i dati trasmessi dal fornitore (di solito nome ed eventualmente immagine del profilo); la tua password Google o Apple non la riceviamo mai. Scopo: fornire l’account e le funzioni online.</p>
+<h3>3.2 Backup nel cloud e sincronizzazione dispositivi</h3>
+<p>Se usi il backup nel cloud, un file di backup dei dati dell’app (incluse foto e file) viene salvato nel tuo spazio di archiviazione personale e protetto. Il backup viene <strong>crittografato sul tuo dispositivo con la tua password di backup</strong> (end-to-end) prima del caricamento. Non conosciamo questa password e non possiamo leggerne il contenuto. Vengono conservati gli ultimi cinque backup; quelli più vecchi vengono eliminati automaticamente.</p>
+<p>Con la sincronizzazione dei dispositivi (Master) più dispositivi tuoi usano lo stesso backup crittografato. A tal fine con ogni backup viene salvato un identificativo casuale del dispositivo, così l’app riconosce da quale dispositivo proviene lo stato più recente. Tutti i dispositivi devono usare la stessa password di backup.</p>
+<h3>3.3 Scansione IA di fatture e tessere</h3>
+<p>Quando scansioni una fattura o una tessera (ad es. tessera assicurativa, di socio o di registrazione), l’immagine o il file PDF viene trasmesso in forma cifrata al nostro server e da lì al servizio di IA Claude di Anthropic PBC (USA) per l’analisi automatica. Vengono estratti per le fatture articoli, prezzi, venditore e data, per le tessere ad esempio nome, numero, emittente e validità. Non conserviamo le immagini in modo permanente; il risultato viene restituito solo alla tua app. Fatture e tessere contengono dati personali come nomi e indirizzi. Usa questa funzione solo se sei d’accordo.</p>
 <h3>3.4 Catalogo comune dei produttori</h3>
 <p>Quando proponi un nuovo produttore o tipo di modello, questi dati (senza dati personali) vengono verificati automaticamente, tra l’altro con l’aiuto di Claude (Anthropic), e in caso di esito positivo proposti a tutti gli utenti.</p>
 <h3>3.5 E-mail</h3>
@@ -46,9 +47,10 @@
 <p>Gli acquisti (Pro) e gli abbonamenti (Master) sono gestiti tramite Google Play. Non riceviamo i tuoi dati di pagamento. Per gestire le tue autorizzazioni utilizziamo il servizio RevenueCat, che tratta un identificativo anonimo e informazioni sull’acquisto (prodotto, data, stato). Per l’elaborazione dei pagamenti vale l’informativa sulla privacy di Google.</p>
 <h3>3.7 Autorizzazioni sul dispositivo</h3>
 <ul>
-<li><strong>Fotocamera e foto:</strong> per fotografare modelli, tessere e fatture. Le immagini restano sul dispositivo, salvo in caso di backup nel cloud o scansione di fatture.</li>
+<li><strong>Fotocamera e foto:</strong> per fotografare modelli, tessere e fatture. Le immagini restano sul dispositivo, salvo in caso di backup nel cloud o scansione IA.</li>
 <li><strong>Posizione:</strong> solo durante l’uso e solo se lasci che l’app inserisca automaticamente il luogo di volo nel libretto. La posizione viene salvata localmente e non ci viene trasmessa.</li>
 <li><strong>File:</strong> per allegare backup e PDF e per condividere modelli.</li>
+<li><strong>Impronta digitale, volto o PIN (blocco app):</strong> la verifica è eseguita dal sistema operativo del dispositivo. L’app sa solo se lo sblocco è riuscito; né l’app né noi riceviamo dati biometrici.</li>
 </ul>
 <h3>3.8 Sito web</h3>
 <p>Il sito rc-hangar.ch è distribuito tramite GitHub Pages (GitHub Inc., USA). Durante la visita vengono trattati dati tecnicamente necessari come indirizzo IP, ora e pagina visitata, per fornire il sito e proteggerlo da abusi. Il sito non utilizza cookie né servizi di analisi o pubblicità.</p>
@@ -63,7 +65,8 @@
 <li><strong>Anthropic PBC</strong> (USA): analisi IA di fatture e proposte per il catalogo</li>
 <li><strong>Resend</strong> (Plus Five Five Inc., USA): invio di e-mail</li>
 <li><strong>RevenueCat Inc.</strong> (USA): gestione di acquisti e abbonamenti</li>
-<li><strong>Google</strong> (Google Ireland Ltd. / Google LLC): Google Play, elaborazione dei pagamenti</li>
+<li><strong>Google</strong> (Google Ireland Ltd. / Google LLC): Google Play, elaborazione dei pagamenti, accesso con Google</li>
+<li><strong>Apple</strong> (Apple Inc., USA): accesso con Apple su iPhone e iPad</li>
 <li><strong>GitHub Inc.</strong> (USA): hosting del sito web</li>
 </ul>
 <p>I dati personali possono quindi essere trasferiti in paesi al di fuori della Svizzera e del SEE, in particolare negli USA. Ove possibile, il trasferimento si basa sullo Swiss-U.S. o EU-U.S. Data Privacy Framework oppure sulle clausole contrattuali standard della Commissione europea riconosciute dall’IFPDT.</p>
@@ -72,13 +75,13 @@
 <p>Se si applica il GDPR, trattiamo i dati per l’esecuzione del contratto (art. 6 par. 1 lett. b GDPR, ad es. account, backup nel cloud, acquisti), sulla base del tuo consenso (lett. a, ad es. scansione fatture, posizione) e per legittimi interessi (lett. f, ad es. funzionamento sicuro del sito).</p>
 
 <h2>7. Conservazione e cancellazione</h2>
-<p>Conserviamo i dati dell’account e i backup nel cloud finché il tuo account esiste. Se elimini l’account, l’account e tutti i backup vengono cancellati entro 30 giorni. Restano riservati gli obblighi legali di conservazione (ad es. per le ricevute d’acquisto). I dati locali sul dispositivo li elimini disinstallando l’app o cancellandone i dati. Come eliminare l’account è spiegato nella pagina <a href="konto-loeschen.html">Elimina account</a>.</p>
+<p>Conserviamo i dati dell’account e i backup nel cloud finché il tuo account esiste. Puoi eliminare l’account in qualsiasi momento direttamente nell’app (Impostazioni › Account e cloud › Elimina account); il tuo accesso e tutti i backup nel cloud vengono eliminati immediatamente. Una richiesta di cancellazione via e-mail viene evasa entro 30 giorni. Restano riservati gli obblighi legali di conservazione (ad es. per le ricevute d’acquisto). I dati locali sul dispositivo li elimini disinstallando l’app o cancellandone i dati. Dettagli nella pagina <a href="konto-loeschen.html">Elimina account</a>.</p>
 
 <h2>8. I tuoi diritti</h2>
 <p>Hai diritto di accesso, rettifica, cancellazione, limitazione del trattamento, consegna o portabilità dei dati, nonché di opposizione e di revoca del consenso. Scrivici a <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Puoi inoltre presentare reclamo a un’autorità di controllo; in Svizzera all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT, <a href="https://www.edoeb.admin.ch">www.edoeb.admin.ch</a>).</p>
 
 <h2>9. Sicurezza dei dati</h2>
-<p>Tutte le connessioni tra app, server e fornitori sono cifrate (HTTPS/TLS). I backup nel cloud sono separati per utente e accessibili solo con il tuo account.</p>
+<p>Tutte le connessioni tra app, server e fornitori sono cifrate (HTTPS/TLS). I backup nel cloud sono inoltre crittografati end-to-end con la tua password di backup (AES-256), separati per utente e accessibili solo con il tuo account. Se lo desideri, il blocco app protegge l’app con impronta digitale, volto o PIN.</p>
 
 <h2>10. Minori</h2>
 <p>RC-Hangar non è destinata a bambini di età inferiore a 13 anni. Non trattiamo consapevolmente dati di bambini sotto i 13 anni.</p>

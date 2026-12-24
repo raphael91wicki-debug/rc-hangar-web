@@ -19,7 +19,7 @@
 <main class="doc">
 
 <h1>Politique de confidentialité</h1>
-<p class="stand">Version du 14 décembre 2026</p>
+<p class="stand">Version du 24 décembre 2026</p>
 <p class="small">Traduction de la version allemande. En cas de divergence, la <a href="/datenschutz.html">version allemande</a> fait foi.</p>
 <p>La présente politique de confidentialité s’applique à l’application <strong>RC-Hangar</strong> (Android, nom de paquet ch.rchangar.app) et au site rc-hangar.ch. Elle se fonde sur la loi suisse sur la protection des données (LPD) et, dans la mesure où il est applicable, sur le règlement général sur la protection des données de l’UE (RGPD).</p>
 
@@ -33,11 +33,12 @@
 
 <h2>3. Données traitées</h2>
 <h3>3.1 Compte utilisateur (connexion)</h3>
-<p>Pour les fonctions en ligne, vous pouvez vous connecter avec votre adresse e-mail. Vous recevez à cet effet un lien de connexion par e-mail. Nous enregistrons votre adresse e-mail, un identifiant utilisateur ainsi que la date d’inscription et de dernière connexion. Finalité : fourniture du compte et des fonctions en ligne.</p>
-<h3>3.2 Sauvegarde dans le cloud</h3>
-<p>Si vous utilisez la sauvegarde dans le cloud, un fichier de sauvegarde de vos données (y compris photos et fichiers) est déposé dans votre espace de stockage personnel et protégé. Vous seul y avez accès avec votre compte. Les cinq dernières sauvegardes sont conservées, les plus anciennes sont supprimées automatiquement.</p>
-<h3>3.3 Reconnaissance de factures (scan IA)</h3>
-<p>Lorsque vous scannez une facture, l’image ou le fichier PDF est transmis de manière chiffrée à notre serveur, puis au service d’IA Claude d’Anthropic PBC (États-Unis) pour une analyse automatique. Sont extraits les articles, prix, vendeur et date. Nous ne conservons pas la facture de manière durable ; le résultat est uniquement renvoyé à votre application. Les factures peuvent contenir des noms et des adresses. N’utilisez cette fonction que si vous êtes d’accord.</p>
+<p>Pour les fonctions en ligne, vous pouvez vous connecter avec votre adresse e-mail (lien de connexion par e-mail) ou avec votre compte Google, et sur iPhone et iPad également avec Apple. Nous enregistrons votre adresse e-mail, un identifiant utilisateur ainsi que la date d’inscription et de dernière connexion. En cas de connexion avec Google ou Apple, nous recevons en plus les informations transmises par le fournisseur (en général le nom et, le cas échéant, la photo de profil) ; nous ne recevons jamais votre mot de passe Google ou Apple. Finalité : fourniture du compte et des fonctions en ligne.</p>
+<h3>3.2 Sauvegarde dans le cloud et synchronisation des appareils</h3>
+<p>Si vous utilisez la sauvegarde dans le cloud, un fichier de sauvegarde de vos données (y compris photos et fichiers) est déposé dans votre espace de stockage personnel et protégé. La sauvegarde est <strong>chiffrée sur votre appareil avec votre mot de passe de sauvegarde</strong> (de bout en bout) avant d’être envoyée. Nous ne connaissons pas ce mot de passe et ne pouvons pas lire le contenu. Les cinq dernières sauvegardes sont conservées, les plus anciennes sont supprimées automatiquement.</p>
+<p>Avec la synchronisation des appareils (Master), plusieurs de vos appareils utilisent la même sauvegarde chiffrée. Un identifiant d’appareil aléatoire est enregistré avec chaque sauvegarde afin que l’application sache de quel appareil provient l’état le plus récent. Tous les appareils doivent utiliser le même mot de passe de sauvegarde.</p>
+<h3>3.3 Scan IA de factures et de cartes</h3>
+<p>Lorsque vous scannez une facture ou une carte (p. ex. carte d’assurance, de membre ou d’immatriculation), l’image ou le fichier PDF est transmis de manière chiffrée à notre serveur, puis au service d’IA Claude d’Anthropic PBC (États-Unis) pour une analyse automatique. Sont extraits, pour les factures, les articles, prix, vendeur et date, pour les cartes par exemple le nom, le numéro, l’émetteur et la validité. Nous ne conservons pas les images de manière durable ; le résultat est uniquement renvoyé à votre application. Les factures et les cartes contiennent des données personnelles telles que noms et adresses. N’utilisez cette fonction que si vous êtes d’accord.</p>
 <h3>3.4 Catalogue commun des fabricants</h3>
 <p>Lorsque vous proposez un nouveau fabricant ou type de modèle, ces indications (sans données personnelles) sont vérifiées automatiquement, notamment à l’aide de Claude (Anthropic), puis proposées à tous les utilisateurs en cas de succès.</p>
 <h3>3.5 E-mails</h3>
@@ -46,9 +47,10 @@
 <p>Les achats (Pro) et abonnements (Master) sont traités via Google Play. Nous ne recevons pas vos données de paiement. Pour gérer vos droits, nous utilisons le service RevenueCat, qui traite un identifiant anonyme et des informations sur l’achat (produit, date, statut). La politique de confidentialité de Google s’applique au traitement des paiements.</p>
 <h3>3.7 Autorisations sur l’appareil</h3>
 <ul>
-<li><strong>Appareil photo et photos :</strong> pour photographier des modèles, des cartes et des factures. Les images restent sur l’appareil, sauf en cas de sauvegarde dans le cloud ou de scan de facture.</li>
+<li><strong>Appareil photo et photos :</strong> pour photographier des modèles, des cartes et des factures. Les images restent sur l’appareil, sauf en cas de sauvegarde dans le cloud ou de scan IA.</li>
 <li><strong>Localisation :</strong> uniquement pendant l’utilisation et seulement si vous laissez l’application inscrire automatiquement le lieu de vol dans le carnet. La position est enregistrée localement et ne nous est pas transmise.</li>
 <li><strong>Fichiers :</strong> pour joindre des sauvegardes et des PDF et pour partager des modèles.</li>
+<li><strong>Empreinte digitale, visage ou code (verrouillage de l’app) :</strong> la vérification est effectuée par le système d’exploitation de votre appareil. L’application apprend seulement si le déverrouillage a réussi ; ni l’application ni nous ne recevons de données biométriques.</li>
 </ul>
 <h3>3.8 Site web</h3>
 <p>Le site rc-hangar.ch est diffusé via GitHub Pages (GitHub Inc., États-Unis). Lors de la consultation, des données techniquement nécessaires telles que l’adresse IP, l’heure et la page consultée sont traitées afin d’afficher le site et de le protéger contre les abus. Le site n’utilise ni cookies, ni services d’analyse ou de publicité.</p>
@@ -63,7 +65,8 @@
 <li><strong>Anthropic PBC</strong> (États-Unis) : analyse par IA des factures et des propositions pour le catalogue</li>
 <li><strong>Resend</strong> (Plus Five Five Inc., États-Unis) : envoi d’e-mails</li>
 <li><strong>RevenueCat Inc.</strong> (États-Unis) : gestion des achats et abonnements</li>
-<li><strong>Google</strong> (Google Ireland Ltd. / Google LLC) : Google Play, traitement des paiements</li>
+<li><strong>Google</strong> (Google Ireland Ltd. / Google LLC) : Google Play, traitement des paiements, connexion avec Google</li>
+<li><strong>Apple</strong> (Apple Inc., États-Unis) : connexion avec Apple sur iPhone et iPad</li>
 <li><strong>GitHub Inc.</strong> (États-Unis) : hébergement du site web</li>
 </ul>
 <p>Des données personnelles peuvent ainsi être transférées dans des pays situés hors de Suisse et de l’EEE, en particulier aux États-Unis. Dans la mesure du possible, le transfert repose sur le Swiss-U.S. ou l’EU-U.S. Data Privacy Framework ou sur les clauses contractuelles types de la Commission européenne reconnues par le PFPDT.</p>
@@ -72,13 +75,13 @@
 <p>Dans la mesure où le RGPD est applicable, nous traitons les données pour l’exécution du contrat (art. 6, al. 1, let. b RGPD, p. ex. compte, sauvegarde dans le cloud, achats), sur la base de votre consentement (let. a, p. ex. scan de factures, localisation) et en raison d’intérêts légitimes (let. f, p. ex. exploitation sûre du site web).</p>
 
 <h2>7. Conservation et suppression</h2>
-<p>Nous conservons les données du compte et les sauvegardes dans le cloud tant que votre compte existe. Si vous supprimez votre compte, le compte et toutes les sauvegardes sont supprimés dans un délai de 30 jours. Les obligations légales de conservation (p. ex. pour les justificatifs d’achat) sont réservées. Vous supprimez les données locales de votre appareil en désinstallant l’application ou en effaçant ses données. La page <a href="konto-loeschen.html">Supprimer le compte</a> explique comment supprimer votre compte.</p>
+<p>Nous conservons les données du compte et les sauvegardes dans le cloud tant que votre compte existe. Vous pouvez supprimer votre compte à tout moment directement dans l’application (Réglages › Compte &amp; cloud › Supprimer le compte) ; votre connexion et toutes les sauvegardes cloud sont alors supprimées immédiatement. Une demande de suppression par e-mail est traitée dans un délai de 30 jours. Les obligations légales de conservation (p. ex. pour les justificatifs d’achat) sont réservées. Vous supprimez les données locales de votre appareil en désinstallant l’application ou en effaçant ses données. Détails sur la page <a href="konto-loeschen.html">Supprimer le compte</a>.</p>
 
 <h2>8. Vos droits</h2>
 <p>Vous avez le droit d’accès, de rectification, d’effacement, de limitation du traitement, de remise ou de portabilité des données ainsi que le droit d’opposition et de retrait d’un consentement. Écrivez-nous à cet effet à <a href="mailto:info@rc-hangar.ch">info@rc-hangar.ch</a>. Vous pouvez en outre déposer une plainte auprès d’une autorité de contrôle, en Suisse auprès du Préposé fédéral à la protection des données et à la transparence (PFPDT, <a href="https://www.edoeb.admin.ch">www.edoeb.admin.ch</a>).</p>
 
 <h2>9. Sécurité des données</h2>
-<p>Toutes les connexions entre l’application, le serveur et les prestataires sont chiffrées (HTTPS/TLS). Les sauvegardes dans le cloud sont séparées par utilisateur et accessibles uniquement avec votre compte.</p>
+<p>Toutes les connexions entre l’application, le serveur et les prestataires sont chiffrées (HTTPS/TLS). Les sauvegardes dans le cloud sont en outre chiffrées de bout en bout avec votre mot de passe de sauvegarde (AES-256), séparées par utilisateur et accessibles uniquement avec votre compte. Si vous le souhaitez, le verrouillage de l’app protège l’application par empreinte digitale, visage ou code.</p>
 
 <h2>10. Enfants</h2>
 <p>RC-Hangar ne s’adresse pas aux enfants de moins de 13 ans. Nous ne traitons pas sciemment de données d’enfants de moins de 13 ans.</p>
