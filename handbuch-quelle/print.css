@@ -74,3 +74,4 @@ dl.faq dt { font-weight:700; margin-top:2.5mm; break-after: avoid; }
 dl.faq dd { margin:0.6mm 0 0 0; padding-left:3.5mm; border-left:.8mm solid var(--line); }
 .contact { background:var(--dark); color:#e5e7eb; border-radius:2.5mm; padding:4mm 5mm; }
 .contact a { color:var(--acc); }
+.contact{break-inside:avoid}

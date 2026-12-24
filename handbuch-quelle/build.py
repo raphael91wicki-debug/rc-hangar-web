@@ -42,15 +42,24 @@ VERSION = '1.9'
 COMPANY = 'Modellflug Kompetenzcenter Schweiz GmbH · rc-hangar.ch'
 
 
-def crops(tmp):
-    os.makedirs(os.path.join(tmp, 'img'), exist_ok=True)
-    os.makedirs(os.path.join(ROOT, 'media', 'handbuch'), exist_ok=True)
-    for i in range(1, 9):
-        im = Image.open(os.path.join(ROOT, 'media', f'screenshot-{i}-gross.jpg')).convert('RGB')
-        c = im.crop((140, 420, 940, 1920))
-        c.save(os.path.join(tmp, 'img', f's{i}.jpg'), quality=88)
-        w = c.copy(); w.thumbnail((420, 1000)); w.save(os.path.join(ROOT, 'media', 'handbuch', f's{i}.jpg'), quality=82)
-    with open(os.path.join(ROOT, 'logo.svg'), 'rb') as f, open(os.path.join(tmp, 'img', 'logo.svg'), 'wb') as g:
+# Bilder je Sprache aus handbuch-quelle/bilder/<lang>/ (reine App-Bildschirme 720 px breit)
+# sN: (Datei, Ausschnitt oben/unten als Anteil der Höhe)
+SHOTS = {
+    1: ('01_hangar', 0, 1), 2: ('03_logbuch', 0, .68), 3: ('02_komponenten', 0, 1),
+    4: ('03_logbuch', .3, 1), 5: ('04_ki_scan', 0, 1), 6: ('06_pilot', 0, 1),
+    7: ('09_qr', 0, 1), 8: ('07_inserat', 0, 1), 9: ('05_todo', 0, 1), 10: ('08_cloud', 0, 1),
+}
+
+
+def crops(tmp, lang):
+    d = os.path.join(tmp, lang, 'img'); os.makedirs(d, exist_ok=True)
+    web = os.path.join(ROOT, 'media', 'handbuch', lang); os.makedirs(web, exist_ok=True)
+    for i, (name, top, bot) in SHOTS.items():
+        im = Image.open(os.path.join(SRC, 'bilder', lang, name + '.jpg')).convert('RGB')
+        c = im.crop((0, round(im.height * top), im.width, round(im.height * bot)))
+        c.save(os.path.join(d, f's{i}.jpg'), quality=88)
+        w = c.copy(); w.thumbnail((420, 1000)); w.save(os.path.join(web, f's{i}.jpg'), quality=82)
+    with open(os.path.join(ROOT, 'logo.svg'), 'rb') as f, open(os.path.join(d, 'logo.svg'), 'wb') as g:
         g.write(f.read())
 
 
@@ -117,7 +126,7 @@ def build_web(lang, content):
             ref = open(cand, encoding='utf-8').read(); break
     header = ref[ref.index('<header'):ref.index('</header>') + 9]
     footer = ref[ref.index('<footer'):ref.index('</footer>') + 9]
-    web = content.replace('src="img/', 'loading="lazy" src="/media/handbuch/')
+    web = content.replace('src="img/', f'loading="lazy" src="/media/handbuch/{lang}/')
     toc = ''.join(f'<li><a href="#{c}">{x.strip()}</a></li>' for c, n, x in chapters(content))
     html = f'''<!DOCTYPE html>
 <html lang="{t["lang"]}">
@@ -152,8 +161,8 @@ def build_web(lang, content):
 if __name__ == '__main__':
     langs = sys.argv[1:] or ['de']
     with tempfile.TemporaryDirectory() as tmp:
-        crops(tmp)
         for lang in langs:
+            crops(tmp, lang)
             content = number_refs(lang, open(os.path.join(SRC, f'{lang}.html'), encoding='utf-8').read())
-            build_pdf(lang, content, tmp)
+            build_pdf(lang, content, os.path.join(tmp, lang))
             build_web(lang, content)
