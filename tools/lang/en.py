@@ -7,7 +7,7 @@ NAV = {"index.html": "Home", "handbuch.html": "Manual", "datenschutz.html": "Pri
 UI = {
     "sprache": "Language",
     "hero": 'Your digital hangar for RC airplanes and helicopters. Models, components, transmitter backups, flight log and maintenance in one place. In English, German, French and Italian.',
-    "badge": 'Get it on Google Play',
+    "badge": 'Get it on Google Play', 'badge_ios': 'Coming soon to the Apple App Store',
     "zum_handbuch": "User manual",
     "pdf": "Download PDF",
     "video": "RC-Hangar on video",

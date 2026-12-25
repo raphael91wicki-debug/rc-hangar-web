@@ -86,3 +86,5 @@ dialog#lb button{position:absolute;top:8px;right:8px;width:40px;height:40px;bord
 .lang a:hover{color:var(--text)}
 .lang a[aria-current]{background:var(--accent);color:#111}
 @media(max-width:600px){.lang{margin-left:auto}}
+.badge.soon{border-style:dashed;border-color:var(--line);color:var(--muted);margin-left:8px}
+@media(max-width:600px){.badge.soon{margin-left:0}}

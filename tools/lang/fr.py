@@ -7,7 +7,7 @@ NAV = {"index.html": "Accueil", "handbuch.html": "Manuel", "datenschutz.html": "
 UI = {
     "sprache": "Langue",
     "hero": 'Votre hangar numérique pour avions et hélicoptères RC. Modèles, composants, sauvegardes de radiocommande, carnet de vol et entretien réunis en un seul endroit. En français, allemand, italien et anglais.',
-    "badge": 'Disponible sur Google Play',
+    "badge": 'Disponible sur Google Play', 'badge_ios': 'Bientôt sur l’App Store d’Apple',
     "zum_handbuch": "Manuel d’utilisation",
     "pdf": "Télécharger le PDF",
     "video": "RC-Hangar en vidéo",
