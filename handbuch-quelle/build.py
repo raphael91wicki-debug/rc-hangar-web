@@ -98,7 +98,7 @@ def build_pdf(lang, content, tmp):
 
     cover = (f'<!DOCTYPE html><html lang="{t["lang"]}"><head><meta charset="utf-8"><style>{css}</style></head><body class="coverbody">'
              f'<div class="cover"><div class="stripe"></div><div class="cv-inner"><img class="cv-logo" src="img/logo.svg">'
-             f'<div class="cv-kicker">{t["kicker"]}</div><div class="cv-title">RC-<span>HANGAR</span></div>'
+             f'<div class="cv-kicker">{t["kicker"]}</div><div class="cv-title">RC-<span>Hangar</span></div>'
              f'<div class="cv-sub">{t["sub"]}</div><div class="cv-shots"><img src="img/s1.jpg"><img src="img/s2.jpg"><img src="img/s4.jpg"></div>'
              f'<div class="cv-meta">{t["meta"].format(v=VERSION, d=t["date"])}</div></div>'
              f'<div class="cv-foot">{COMPANY}</div><div class="stripe bottom"></div></div></body></html>')
